@@ -10,7 +10,7 @@ For enquiries about our **research**, **collaborations**, or **opportunities** t
 
 ## Benoit Ballester 
 
-Inserm Research Director, HDR<br>
+Inserm Research Director, Ph.D, HDR<br>
 Regulatory bioinformatics<br>
 TAGC — Theories and Approaches of Genomic Complexity<br>
 Inserm U1090 · Aix-Marseille University
