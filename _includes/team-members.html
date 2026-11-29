@@ -1,0 +1,25 @@
+<ul class="list-unstyled team-member-list">
+{% for member in include.members %}
+  <li class="card team-member-card">
+    <div class="row mt-3">
+      <div class="col-md-3">
+        {% assign member_image = member.image | default: 'researcher.png' %}
+        <img src="{{ '/images/team/' | append: member_image | relative_url }}"
+             class="card-img img-responsive img-thumbnail team-member-photo"
+             width="150" height="150"
+             alt="{% if member.image %}{{ member.name | escape }}{% endif %}"
+             loading="lazy"/>
+      </div>
+      <div class="col-md-9">
+        <div class="card-body">
+          <h3 class="card-title h4">{{ member.name | escape }}</h3>
+          <p class="card-text">{{ member.role | escape }}</p>
+          {% if member.previous_role %}
+          <p class="text-muted">{{ member.previous_role | escape }}</p>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+  </li>
+{% endfor %}
+</ul>

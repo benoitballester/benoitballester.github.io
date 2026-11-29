@@ -1,7 +1,7 @@
 ---
-title: "Team"
+title: "People"
 layout: default
-excerpt: "RT2 Lab: Team members"
+excerpt: "Current members and alumni of the regulatory bioinformatics group at TAGC."
 sitemap: false
 permalink: /team/
 ---
@@ -9,53 +9,10 @@ permalink: /team/
 <h1>People</h1>
 <p>Meet the people in our regulatory bioinformatics group at the TAGC lab.</p>
 
-<!-- Staff -->
+<h2 id="staff">Current members</h2>
+{% include team-members.html members=site.data.team.current_members %}
 
-<h2><a id="staff"></a>Current members</h2>
-{% assign members = site.posts | where: 'category', 'staff' | sort: 'date' %}
-{% for member in members %}
-<div class="card team-member-card">
-    <div class="row mt-3">
-        <div class="col-md-2">
-            <a href="{{ member.url | relative_url }}">
-                <img src="{{ '/images/team/' | append: member.image | relative_url }}"
-                    class="card-img img-responsive img-thumbnail"
-                    style="filter: grayscale(100%); max-width: 100px;"/>
-            </a>
-        </div>
+<h2 id="alumni">Alumni</h2>
+{% include team-members.html members=site.data.team.alumni %}
 
-        <div class="col-md-10">
-            <div class="card-body">
-            <h4 class="card-title">{{ member.title }}</h4>
-            <p class="card-text">{{ member.role }}</p>
-            </div>
-        </div>
-    </div>
-</div>
-{% endfor %}
-
-<!-- Students -->
-
-<h2><a id="alumni"></a>Alumni</h2>
-{% assign members = site.posts | where: 'category', 'alumni' | sort: 'date' %}
-{% for member in members %}
-<div class="card team-member-card">
-    <div class="row mt-3">
-        <div class="col-md-2">
-            <a href="{{ member.url | relative_url }}">
-                <img src="{{ '/images/team/' | append: member.image | relative_url }}"
-                    class="card-img img-responsive img-thumbnail"
-                    style="filter: grayscale(100%); max-width: 100px;"/>
-            </a>
-        </div>
-
-        <div class="col-md-10">
-            <div class="card-body">
-            <h4 class="card-title">{{ member.title }}</h4>
-            <p class="card-text">{{ member.role }}</p>
-            </div>
-        </div>
-    </div>
-</div>
-
-{% endfor %}
+<p class="text-muted"><small>Portraits sourced from the <a href="https://tagc.univ-amu.fr/fr/annuaire">TAGC website</a>.</small></p>

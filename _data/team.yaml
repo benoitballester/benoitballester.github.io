@@ -1,0 +1,50 @@
+current_members:
+  - name: Benoit Ballester
+    role: Inserm Research Director · Leader
+    image: benoit-ballester.jpg
+    image_source: https://tagc.univ-amu.fr/fr/annuaire/ballester-benoit
+  - name: Narimène Assaidi
+    role: PhD student · Exonic enhancers
+  - name: Magali Torres
+    role: Research engineer, Inserm · PhD candidate through VAE
+    image: magali-torres.jpg
+    image_source: https://tagc.univ-amu.fr/fr/annuaire/torres-magali
+  - name: Opaline Lopes
+    role: PhD student · Co-supervised with Anamaria Necsulea
+  - name: Louis Souville
+    role: Research engineer, Inserm · Part-time, ReMap
+    image: louis-souville.jpg
+    image_source: https://tagc.univ-amu.fr/fr/annuaire/souville-louis
+  - name: Asmaa Yahia
+    role: MSc student in Bioinformatics · M1 · Co-supervised with Jacques van Helden
+  - name: Lilou Imbert
+    role: Undergraduate student · L3
+
+alumni:
+  - name: Jean-Christophe Mouren
+    role: PhD student · Exonic enhancers
+    image: jean-christophe-mouren.jpg
+    image_source: https://tagc.univ-amu.fr/fr/alumni/2025
+  - name: Pierre de Langen
+    role: PhD student · Intergenic transcription
+    previous_role: MSc student · M2, 2020
+  - name: Fayrouz Hammal
+    role: PhD student · ReMap and gene regulation
+  - name: Jeanne Chèneby
+    role: PhD student · Identification and characterisation of cis-regulatory elements
+  - name: Aurélien Griffon
+    role: PhD student · Regulatory landscapes and ChIP-seq integration
+  - name: Hugo Martin
+    role: MSc student · M1, 2020 · ReMap
+  - name: Adèle Simler
+    role: Research intern · 2020
+  - name: Louai Kassa Baghdouche
+    role: Research intern · 2021
+  - name: Andreia Campos Ferreira
+    role: Research intern · 2022
+  - name: Allyssa Douida
+    role: MSc student · ReMap
+  - name: Zacharie Ménétrier
+    role: MSc student · ReMap
+  - name: Martin Mestdagh
+    role: MSc student · ReMap

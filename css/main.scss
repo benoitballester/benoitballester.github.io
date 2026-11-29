@@ -38,6 +38,13 @@ figcaption {
 .team-member-card {
   margin-top: 20px;
   margin-bottom: 20px;
+
+  .team-member-photo {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    filter: grayscale(100%);
+  }
 }
 
 .container-fluid {

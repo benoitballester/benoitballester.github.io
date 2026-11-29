@@ -41,7 +41,7 @@ Ouvre alors http://localhost:4002/.
 | Nom, description, email, adresse du site | `_config.yml` |
 | Accueil | `_pages/home.md` |
 | Recherche | `_pages/research.md` |
-| Membres de l'équipe | `_pages/team/_posts/` |
+| Membres actuels et alumni | `_data/team.yaml` |
 | Publications, prépublications, code et données | `_data/citations.yaml` |
 | Actualités | `_data/news.yml` |
 | Offres | `_pages/openings.md` |
@@ -74,7 +74,9 @@ Une fois ton domaine acheté, tu pourras le configurer dans **Settings → Pages
 
 Voir la [documentation officielle de GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 
-Les textes des projets détaillés se trouvent dans `_pages/projects/`. Les liens et métriques bibliographiques sont copiés dans `_data/publication_resources.yaml` et `_data/publication_metrics.yaml`. Leur actualisation reste effectuée dans le site source ; recopier ces trois fichiers pour mettre à jour la bibliographie. Les profils de membres sont les exemples du site source, à remplacer avant publication. Les images du modèle restent inchangées.
+Les textes des projets détaillés se trouvent dans `_pages/projects/`. Les liens et métriques bibliographiques sont copiés dans `_data/publication_resources.yaml` et `_data/publication_metrics.yaml`. Leur actualisation reste effectuée dans le site source ; recopier ces trois fichiers pour mettre à jour la bibliographie. Les membres actuels et les alumni sont définis dans `_data/team.yaml` et affichés dans l'ordre de ce fichier sur la page People. Les images du modèle restent inchangées.
+
+Les portraits de l'équipe se trouvent dans `images/team/` et s'affichent dans des vignettes de **150 × 150 px**. Pour ajouter un portrait, renseigne son nom de fichier dans le champ `image` du membre dans `_data/team.yaml` ; le champ `image_source` conserve le lien vers la page d'origine. Sans portrait, la vignette d'attente du modèle est utilisée.
 
 Les quatre articles de « Group highlights » sont configurés dans `_data/publication_highlights.yaml` (DOI, vignette et résumé). Les titres, auteurs et liens sont repris automatiquement des données bibliographiques existantes.
 
