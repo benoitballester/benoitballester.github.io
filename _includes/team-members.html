@@ -4,7 +4,7 @@
     <div class="row mt-3">
       <div class="col-md-3">
         {% assign member_image = member.image | default: 'researcher.png' %}
-        <img src="{{ '/images/team/' | append: member_image | relative_url }}"
+        <img src="{{ '/images/team/' | append: member_image | relative_url }}?v={{ site.time | date: '%s' }}"
              class="card-img img-responsive img-thumbnail team-member-photo"
              width="150" height="150"
              alt="{% if member.image %}{{ member.name | escape }}{% endif %}"
