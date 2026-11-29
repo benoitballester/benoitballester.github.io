@@ -1,0 +1,2027 @@
+# DO NOT EDIT, GENERATED AUTOMATICALLY
+
+- id: doi:10.64898/2026.11.22.768006
+  title: Full-length transcript architecture reveals RNA fate and regulatory state
+  authors:
+  - Yifan Dai
+  - Arnaud Stigliani
+  - Jamie Yam Auxillos
+  - William Garland
+  - Kathryn Williams
+  - Louis Souville
+  - "Beno\xEEt Ballester"
+  - Ane Amundarain
+  - Mehdi Parviz
+  - Anila George
+  - "Christian Vaagens\xF8"
+  - Robin Andersson
+  - Torben Heick Jensen
+  - Albin Sandelin
+  publisher: openRxiv
+  date: '2026-11-24'
+  link: https://doi.org/hct6bc
+  section: publications
+  type: preprint
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.5281/zenodo.18375258
+  title: Text mining and analysis of "data available upon request" statements in scientific
+    articles. (Data)
+  authors:
+  - Benoit Ballester
+  publisher: Zenodo
+  date: '2026-01-26'
+  link: https://doi.org/10.5281/zenodo.18375258
+  section: open-data
+  type: data
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/203611186
+- id: doi:10.5281/zenodo.18377385
+  title: Text mining and analysis of "data available upon request" statements in scientific
+    articles. (XMLs)
+  authors:
+  - Benoit Ballester
+  publisher: Zenodo
+  date: '2026-01-26'
+  link: https://doi.org/10.5281/zenodo.18377385
+  section: open-data
+  type: data
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/203746773
+- id: doi:10.5281/zenodo.18339877
+  title: Text mining and analysis of "data available upon request" statements in scientific
+    articles. (Code)
+  authors:
+  - Benoit Ballester
+  publisher: Zenodo
+  date: '2026-01-22'
+  link: https://doi.org/10.5281/zenodo.18339877
+  section: code
+  type: source
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/203267800
+- id: doi:10.57745/geihvn
+  title: 'ReMap mESC ChIP-seq processed signal tracks: bigWig files from public mouse
+    embryonic stem cell datasets'
+  authors:
+  - Benoit BALLESTER
+  - Louis SOUVILLE
+  publisher: Recherche Data Gouv
+  date: '2026-01-01'
+  link: https://doi.org/10.57745/geihvn
+  section: open-data
+  type: data
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: year
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/218775242
+- id: doi:10.1101/gr.279652.124
+  title: Integrating genetic variation with deep learning provides context for variants
+    impacting transcription factor binding during embryogenesis
+  authors:
+  - Olga M Sigalova
+  - Mattia Forneris
+  - Frosina Stojanovska
+  - Bingqing Zhao
+  - Rebecca R Viales
+  - Adam Rabinowitz
+  - Fayrouz Hammal
+  - "Beno\xEEt Ballester"
+  - Judith B Zaugg
+  - Eileen E M Furlong
+  publisher: Genome research
+  date: '2025-05-02'
+  link: https://doi.org/10.1101/gr.279652.124
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/182313950
+- id: doi:10.1101/2025.03.27.645641
+  title: Exonic enhancers are a widespread class of dual-function regulatory elements
+  authors:
+  - Jean-Christophe Mouren
+  - Magali Torres
+  - Antoinette van Ouwerkerk
+  - Iris Manosalva
+  - Frederic Gallardo
+  - Salvatore Spicuglia
+  - Benoit Ballester
+  publisher: ORCID record
+  date: '2025-04-01'
+  link: https://doi.org/10.1101/2025.03.27.645641
+  section: publications
+  type: preprint
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/181349096
+- id: doi:10.5281/zenodo.15114575
+  title: Code - Exonic enhancers are a widespread class of dual-function regulatory
+    elements
+  authors:
+  - Jean-Christophe Mouren
+  - Benoit Ballester
+  publisher: Zenodo
+  date: '2025-03-31'
+  link: https://doi.org/10.5281/zenodo.15114575
+  section: code
+  type: source
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/181268274
+- id: doi:10.5281/zenodo.15079250
+  title: Supplementary Data - Exonic enhancers are a widespread class of dual-function
+    regulatory elements
+  authors:
+  - Jean-Christophe Mouren
+  - Magali TORRES
+  - Antoinette van Ouwerkerk
+  - Manosalva
+  - Frederic Gallardo
+  - Salvatore Spicuglia
+  - Benoit Ballester
+  publisher: Zenodo
+  date: '2025-09-26'
+  link: https://doi.org/10.5281/zenodo.15079250
+  section: open-data
+  type: data
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/180766653
+- id: doi:10.1093/nar/gkae1270
+  title: Comprehensive mapping of genetic variation at Epromoters reveals pleiotropic
+    association with multiple disease traits
+  authors:
+  - Jing Wan
+  - Antoinette van Ouwerkerk
+  - Jean-Christophe Mouren
+  - Carla Heredia
+  - Lydie Pradel
+  - Benoit Ballester
+  - Jean-Christophe Andrau
+  - Salvatore Spicuglia
+  publisher: Nucleic acids research
+  date: '2025-02-08'
+  link: https://doi.org/10.1093/nar/gkae1270
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/174144065
+- id: doi:10.1101/2024.10.24.619975
+  title: Contextualising transcription factor binding during embryogenesis using natural
+    sequence variation
+  authors:
+  - Olga Sigalova
+  - Mattia Forneris
+  - Frosina Stojanovska
+  - Bingqing Zhao
+  - Rebecca Viales
+  - Adam Rabinowitz
+  - Fayrouz Hamal
+  - "Beno\xEEt Ballester"
+  - Judith Zaugg
+  - Eileen E.M. Furlong
+  publisher: ORCID record
+  date: '2024-10-24'
+  link: https://doi.org/10.1101/2024.10.24.619975
+  section: publications
+  type: preprint
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/170221817
+- id: doi:10.5281/zenodo.10926960
+  title: 'MUFFIN : A suite of tools for the analysis of functional sequencing data
+    - Example input data'
+  authors:
+  - Pierre de Langen
+  - Benoit Ballester
+  publisher: Zenodo
+  date: '2024-04-03'
+  link: https://doi.org/10.5281/zenodo.10926960
+  section: open-data
+  type: data
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/158552713
+- id: doi:10.5281/zenodo.10853625
+  title: Data source for the ReMap REST API
+  authors:
+  - Benoit Ballester
+  - "Aur\xE9lie Bergon"
+  - Fabrice Lopez
+  publisher: Zenodo
+  date: '2024-03-22'
+  link: https://doi.org/10.5281/zenodo.10853625
+  section: open-data
+  type: data
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/158552720
+- id: doi:10.57745/ongxgd
+  title: 'Intergenic RNAPII Atlas : output data'
+  authors:
+  - Benoit BALLESTER
+  publisher: Recherche Data Gouv
+  date: '2024-01-01'
+  link: https://doi.org/10.57745/ongxgd
+  section: open-data
+  type: data
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: year
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/218872257
+- id: doi:10.1101/2023.12.11.570597
+  title: 'MUFFIN : A suite of tools for the analysis of functional sequencing data'
+  authors:
+  - Pierre de Langen
+  - Benoit Ballester
+  publisher: ORCID record
+  date: '2023-12-12'
+  link: https://doi.org/10.1101/2023.12.11.570597
+  section: publications
+  type: preprint
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/148582555
+- id: doi:10.1016/j.xgen.2023.100411
+  title: Characterizing intergenic transcription at RNA polymerase II binding sites
+    in normal and cancer tissues
+  authors:
+  - Pierre de Langen
+  - Fayrouz Hammal
+  - "Elise Gu\xE9ret"
+  - Jean-Christophe Mouren
+  - Lionel Spinelli
+  - Benoit Ballester
+  publisher: Cell genomics
+  date: '2023-10-01'
+  link: https://doi.org/10.1016/j.xgen.2023.100411
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: month
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/143262907
+- id: doi:10.1093/database/baad037
+  title: 'ChagasDB: 80 years of publicly available data on the molecular host response
+    to Trypanosoma cruzi infection in a single database'
+  authors:
+  - Pauline Brochet
+  - Jean-Christophe Mouren
+  - Laurent Hannouche
+  - Fabrice Lopez
+  - Benoit Ballester
+  - Edecio Cunha-Neto
+  - Lionel Spinelli
+  - Christophe Chevillard
+  publisher: 'Database : the journal of biological databases and curation'
+  date: '2023-05-26'
+  link: https://doi.org/10.1093/database/baad037
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/135606356
+- id: doi:10.5281/zenodo.7785392
+  title: 'Intergenic RNAPII Atlas : input data'
+  authors:
+  - Pierre de Langen
+  - Fayrouz Hammal
+  - "Elise Gu\xE9ret"
+  - Jean-Christophe Mouren
+  - Lionel Spinelli
+  - Benoit Ballester
+  publisher: Zenodo
+  date: '2023-04-06'
+  link: https://doi.org/10.5281/zenodo.7785392
+  section: open-data
+  type: data
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/158552733
+- id: doi:10.1101/2023.03.24.534112
+  title: Normal and cancer tissues are accurately characterised by intergenic transcription
+    at RNA polymerase 2 binding sites
+  authors:
+  - Pierre de Langen
+  - Fayrouz Hammal
+  - "Elise Gu\xE9ret"
+  - Lionel Spinelli
+  - Benoit Ballester
+  publisher: ORCID record
+  date: '2023-03-25'
+  link: https://doi.org/10.1101/2023.03.24.534112
+  section: publications
+  type: preprint
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/131574574
+- id: doi:10.5281/zenodo.7740073
+  title: 'Intergenic RNAP2 Atlas : output data'
+  authors:
+  - Pierre de Langen
+  - Fayrouz Hammal
+  - "Elise Gu\xE9ret"
+  - Lionel Spinelli
+  - Benoit Ballester
+  publisher: Zenodo
+  date: '2023-03-17'
+  link: https://doi.org/10.5281/zenodo.7740073
+  section: open-data
+  type: data
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/158552730
+- id: doi:10.5281/zenodo.5510266
+  title: JASPAR TFBS LOLA databases - Part 1
+  authors:
+  - Jaime Abraham Castro Mondragon
+  - Rafael Riudavets Puig
+  - Ieva Rauluseviciute
+  - Roza Berhanu Lemma
+  - Laura Turchi
+  - Romain Blanc-Mathieu
+  - Jeremy Lucas
+  - Paul Boddie
+  - Aziz Khan
+  - "Nicol\xE1s Manosalva P\xE9rez"
+  - Oriol Fornes
+  - Tiffany Y. Leung
+  - Alejandro Aguirre
+  - Fayrouz Hammal
+  - Daniel Schmelter
+  - Damir Baranasic
+  - Benoit Ballester
+  - Albin Sandelin
+  - Boris Lenhard
+  - Klaas Vandepoele
+  - Wyeth W. Wasserman
+  - "Fran\xE7ois Parcy"
+  - Anthony Mathelier
+  publisher: Zenodo
+  date: '2022-07-25'
+  link: https://doi.org/10.5281/zenodo.5510266
+  section: open-data
+  type: data
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/158552756
+- id: doi:10.5281/zenodo.5511679
+  title: JASPAR TFBS LOLA databases - Part 2
+  authors:
+  - Jaime Abraham Castro Mondragon
+  - Rafael Riudavets Puig
+  - Ieva Rauluseviciute
+  - Roza Berhanu Lemma
+  - Laura Turchi
+  - Romain Blanc-Mathieu
+  - Jeremy Lucas
+  - Paul Boddie
+  - Aziz Khan
+  - "Nicol\xE1s Manosalva P\xE9rez"
+  - Oriol Fornes
+  - Tiffany Y. Leung
+  - Alejandro Aguirre
+  - Fayrouz Hammal
+  - Daniel Schmelter
+  - Damir Baranasic
+  - Benoit Ballester
+  - Albin Sandelin
+  - Boris Lenhard
+  - Klaas Vandepoele
+  - Wyeth W. Wasserman
+  - "Fran\xE7ois Parcy"
+  - Anthony Mathelier
+  publisher: Zenodo
+  date: '2022-07-25'
+  link: https://doi.org/10.5281/zenodo.5511679
+  section: open-data
+  type: data
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/158552757
+- id: doi:10.1093/nar/gkab1113
+  title: 'JASPAR 2022: the 9th release of the open-access database of transcription
+    factor binding profiles'
+  authors:
+  - Jaime A Castro-Mondragon
+  - Rafael Riudavets-Puig
+  - Ieva Rauluseviciute
+  - Roza Berhanu Lemma
+  - Laura Turchi
+  - Romain Blanc-Mathieu
+  - Jeremy Lucas
+  - Paul Boddie
+  - Aziz Khan
+  - "Nicol\xE1s Manosalva P\xE9rez"
+  - Oriol Fornes
+  - Tiffany Y Leung
+  - Alejandro Aguirre
+  - Fayrouz Hammal
+  - Daniel Schmelter
+  - Damir Baranasic
+  - Benoit Ballester
+  - Albin Sandelin
+  - Boris Lenhard
+  - Klaas Vandepoele
+  - Wyeth W Wasserman
+  - "Fran\xE7ois Parcy"
+  - Anthony Mathelier
+  publisher: Nucleic acids research
+  date: '2022-01-07'
+  link: https://doi.org/10.1093/nar/gkab1113
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/114527163
+- id: doi:10.1093/nar/gkab996
+  title: 'ReMap 2022: a database of Human, Mouse, Drosophila and Arabidopsis regulatory
+    regions from an integrative analysis of DNA-binding sequencing experiments'
+  authors:
+  - Fayrouz Hammal
+  - Pierre de Langen
+  - "Aur\xE9lie Bergon"
+  - Fabrice Lopez
+  - Benoit Ballester
+  publisher: Nucleic acids research
+  date: '2022-01-01'
+  link: https://doi.org/10.1093/nar/gkab996
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/102851688
+- id: doi:10.1016/j.bbagrm.2021.194768
+  title: 'The gene regulation knowledge commons: the action area of GREEKC'
+  authors:
+  - Martin Kuiper
+  - Joseph Bonello
+  - "Jesualdo T Fern\xE1ndez-Breis"
+  - Philipp Bucher
+  - Matthias E Futschik
+  - Pascale Gaudet
+  - Ivan V Kulakovskiy
+  - Luana Licata
+  - Colin Logie
+  - Ruth C Lovering
+  - Vsevolod J Makeev
+  - Sandra Orchard
+  - Simona Panni
+  - Livia Perfetto
+  - David Sant
+  - Stefan Schulz
+  - Steven Vercruysse
+  - Daniel R Zerbino
+  - "Astrid L\xE6greid"
+  - ''
+  publisher: Biochimica et biophysica acta. Gene regulatory mechanisms
+  date: '2022-01-01'
+  link: https://doi.org/10.1016/j.bbagrm.2021.194768
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: month
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/114527178
+- id: doi:10.1186/s12859-021-04359-2
+  title: Anomaly detection in genomic catalogues using unsupervised multi-view autoencoders
+  authors:
+  - "Quentin Ferr\xE9"
+  - "Jeanne Ch\xE8neby"
+  - Denis Puthier
+  - "C\xE9cile Capponi"
+  - "Beno\xEEt Ballester"
+  publisher: BMC bioinformatics
+  date: '2021-12-01'
+  link: https://doi.org/10.1186/s12859-021-04359-2
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: month
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/114567961
+- id: doi:10.1186/s13059-020-01996-3
+  title: Insights gained from a comprehensive all-against-all transcription factor
+    binding motif benchmarking study
+  authors:
+  - Giovanna Ambrosini
+  - Ilya Vorontsov
+  - Dmitry Penzar
+  - Romain Groux
+  - Oriol Fornes
+  - Daria D Nikolaeva
+  - Benoit Ballester
+  - Jan Grau
+  - Ivo Grosse
+  - Vsevolod Makeev
+  - Ivan Kulakovskiy
+  - Philipp Bucher
+  publisher: Genome biology
+  date: '2020-05-11'
+  link: https://doi.org/10.1186/s13059-020-01996-3
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/74216283
+- id: doi:10.1038/s41467-020-18527-0
+  title: A predictable conserved DNA base composition signature defines human core
+    DNA replication origins
+  authors:
+  - Ildem Akerman
+  - Bahar Kasaai
+  - Alina Bazarova
+  - Pau Biak Sang
+  - Isabelle Peiffer
+  - Marie Artufel
+  - Romain Derelle
+  - Gabrielle Smith
+  - Marta Rodriguez-Martinez
+  - Manuela Romano
+  - Sandrina Kinet
+  - Peter Tino
+  - Charles Theillet
+  - Naomi Taylor
+  - Benoit Ballester
+  - "Marcel M\xE9chali"
+  publisher: Nature communications
+  date: '2020-09-21'
+  link: https://doi.org/10.1038/s41467-020-18527-0
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/80852743
+- id: doi:10.5281/zenodo.3702149
+  title: Data for the paper "Insights gained from a comprehensive all-against-all
+    transcription factor binding motif benchmarking study".
+  authors:
+  - Giovanna Ambrosini
+  - Ilya Vorontsov
+  - Dmitry Penzar
+  - Romain Groux
+  - Oriol Fornes
+  - Daria Nikolaeva
+  - Benoit Ballester
+  - Jan Grau
+  - Ivo Grosse
+  - Vsevolod Makeev
+  - Ivan Kulakovskiy
+  - Philipp Bucher
+  publisher: Zenodo
+  date: '2020-03-10'
+  link: https://doi.org/10.5281/zenodo.3702149
+  section: open-data
+  type: data
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/158552750
+- id: doi:10.5281/zenodo.3695374
+  title: Benchmarks for the paper "Insights gained from a comprehensive all-against-all
+    transcription factor binding motif benchmarking study"
+  authors:
+  - Giovanna Ambrosini
+  - Ilya Vorontsov
+  - Dmitry Penzar
+  - Romain Groux
+  - Oriol Fornes
+  - Daria Nikolaeva
+  - Benoit Ballester
+  - Jan Grau
+  - Ivo Grosse
+  - Vsevolod Makeev
+  - Ivan Kulakovskiy
+  - Philipp Bucher
+  publisher: Zenodo
+  date: '2020-03-03'
+  link: https://doi.org/10.5281/zenodo.3695374
+  section: code
+  type: source
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/158552737
+- id: doi:10.1038/s41467-020-16122-x
+  title: 'Author Correction: Involvement of G-quadruplex regions in mammalian replication
+    origin activity'
+  authors:
+  - Paulina Prorok
+  - Marie Artufel
+  - Antoine Aze
+  - Philippe Coulombe
+  - Isabelle Peiffer
+  - Laurent Lacroix
+  - "Aurore Gu\xE9din"
+  - Jean-Louis Mergny
+  - Julia Damaschke
+  - Aloys Schepers
+  - Christelle Cayrou
+  - Marie-Paule Teulade-Fichou
+  - Benoit Ballester
+  - "Marcel M\xE9chali"
+  publisher: Nature communications
+  date: '2020-06-11'
+  link: https://doi.org/10.1038/s41467-020-16122-x
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/114567959
+- id: doi:10.1093/nar/gkz1001
+  title: 'JASPAR 2020: update of the open-access database of transcription factor
+    binding profiles'
+  authors:
+  - Oriol Fornes
+  - Jaime A Castro-Mondragon
+  - Aziz Khan
+  - Robin van der Lee
+  - Xi Zhang
+  - Phillip A Richmond
+  - Bhavi P Modi
+  - Solenne Correard
+  - Marius Gheorghe
+  - "Damir Barana\u0161i\u0107"
+  - Walter Santana-Garcia
+  - Ge Tan
+  - "Jeanne Ch\xE8neby"
+  - Benoit Ballester
+  - "Fran\xE7ois Parcy"
+  - Albin Sandelin
+  - Boris Lenhard
+  - Wyeth W Wasserman
+  - Anthony Mathelier
+  publisher: Nucleic acids research
+  date: '2019-11-08'
+  link: https://doi.org/10.1093/nar/gkz1001
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/114567958
+- id: doi:10.1093/nar/gkz945
+  title: 'ReMap 2020: a database of regulatory regions from an integrative analysis
+    of Human and Arabidopsis DNA-binding sequencing experiments'
+  authors:
+  - "Jeanne Ch\xE8neby"
+  - "Zacharie M\xE9n\xE9trier"
+  - Martin Mestdagh
+  - Thomas Rosnet
+  - Allyssa Douida
+  - Wassim Rhalloussi
+  - "Aur\xE9lie Bergon"
+  - Fabrice Lopez
+  - Benoit Ballester
+  publisher: Nucleic acids research
+  date: '2019-10-29'
+  link: https://doi.org/10.1093/nar/gkz945
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/63894028
+- id: doi:10.1093/nar/gky1210
+  title: A map of direct TF-DNA interactions in the human genome
+  authors:
+  - Marius Gheorghe
+  - Geir Kjetil Sandve
+  - Aziz Khan
+  - "Jeanne Ch\xE8neby"
+  - Benoit Ballester
+  - Anthony Mathelier
+  publisher: Nucleic acids research
+  date: '2019-02-28'
+  link: https://doi.org/10.1093/nar/gky1210
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/51295225
+- id: doi:10.1038/s41467-019-11104-0
+  title: Involvement of G-quadruplex regions in mammalian replication origin activity
+  authors:
+  - Paulina Prorok
+  - Marie Artufel
+  - Antoine Aze
+  - Philippe Coulombe
+  - Isabelle Peiffer
+  - Laurent Lacroix
+  - "Aurore Gu\xE9din"
+  - Jean-Louis Mergny
+  - Julia Damaschke
+  - Aloys Schepers
+  - Christelle Cayrou
+  - Marie-Paule Teulade-Fichou
+  - Benoit Ballester
+  - "Marcel M\xE9chali"
+  publisher: Nature communications
+  date: '2019-07-22'
+  link: https://doi.org/10.1038/s41467-019-11104-0
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/114567966
+- id: doi:10.1093/nar/gkx1092
+  title: 'ReMap 2018: an updated atlas of regulatory regions from an integrative analysis
+    of DNA-binding ChIP-seq experiments'
+  authors:
+  - "Jeanne Ch\xE8neby"
+  - Marius Gheorghe
+  - Marie Artufel
+  - Anthony Mathelier
+  - Benoit Ballester
+  publisher: Nucleic acids research
+  date: '2018-01-04'
+  link: https://doi.org/10.1093/nar/gkx1092
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/38437373
+- id: doi:10.25504/fairsharing.c8dxsv
+  title: 'FAIRsharing record for: ReMap'
+  authors:
+  - FAIRsharing Team
+  - Benoit Ballester
+  publisher: FAIRsharing
+  date: '2018-01-01'
+  link: https://doi.org/10.25504/fairsharing.c8dxsv
+  section: open-data
+  type: data
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: year
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/173183042
+- id: doi:10.1093/nar/gkx1188
+  title: 'JASPAR 2018: update of the open-access database of transcription factor
+    binding profiles and its web framework'
+  authors:
+  - Aziz Khan
+  - Oriol Fornes
+  - Arnaud Stigliani
+  - Marius Gheorghe
+  - Jaime A Castro-Mondragon
+  - Robin van der Lee
+  - Adrien Bessy
+  - "Jeanne Ch\xE8neby"
+  - Shubhada R Kulkarni
+  - Ge Tan
+  - Damir Baranasic
+  - David J Arenillas
+  - Albin Sandelin
+  - Klaas Vandepoele
+  - Boris Lenhard
+  - "Beno\xEEt Ballester"
+  - Wyeth W Wasserman
+  - "Fran\xE7ois Parcy"
+  - Anthony Mathelier
+  publisher: Nucleic acids research
+  date: '2018-01-04'
+  link: https://doi.org/10.1093/nar/gkx1188
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/114567975
+- id: doi:10.1093/nar/gkx1126
+  title: 'JASPAR 2018: update of the open-access database of transcription factor
+    binding profiles and its web framework'
+  authors:
+  - Aziz Khan
+  - Oriol Fornes
+  - Arnaud Stigliani
+  - Marius Gheorghe
+  - Jaime A Castro-Mondragon
+  - Robin van der Lee
+  - Adrien Bessy
+  - "Jeanne Ch\xE8neby"
+  - Shubhada R Kulkarni
+  - Ge Tan
+  - Damir Baranasic
+  - David J Arenillas
+  - Albin Sandelin
+  - Klaas Vandepoele
+  - Boris Lenhard
+  - "Beno\xEEt Ballester"
+  - Wyeth W Wasserman
+  - "Fran\xE7ois Parcy"
+  - Anthony Mathelier
+  publisher: Nucleic acids research
+  date: '2018-01-04'
+  link: https://doi.org/10.1093/nar/gkx1126
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/38641249
+- id: doi:10.7490/f1000research.1114703.1
+  title: 'ChIP-eat: from raw reads to high accuracy TFBS prediction'
+  authors:
+  - Marius Gheorghe
+  - Jeanne Cheneby
+  - Benoit Ballester
+  - Anthony Mathelier
+  publisher: F1000Research
+  date: '2017-08-14'
+  link: https://doi.org/10.7490/f1000research.1114703.1
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/58748105
+- id: doi:10.1101/gr.192799.115
+  title: The chromatin environment shapes DNA replication origin organization and
+    defines origin classes
+  authors:
+  - Christelle Cayrou
+  - Benoit Ballester
+  - Isabelle Peiffer
+  - Romain Fenouil
+  - Philippe Coulombe
+  - Jean-Christophe Andrau
+  - Jacques van Helden
+  - "Marcel M\xE9chali"
+  publisher: Genome research
+  date: '2015-12-01'
+  link: https://doi.org/10.1101/gr.192799.115
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: month
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/22746845
+- id: doi:10.1038/ncomms7905
+  title: High-throughput and quantitative assessment of enhancer activity in mammals
+    by CapStarr-seq
+  authors:
+  - Laurent Vanhille
+  - "Aur\xE9lien Griffon"
+  - Muhammad Ahmad Maqbool
+  - Joaquin Zacarias-Cabeza
+  - Lan T M Dao
+  - Nicolas Fernandez
+  - Benoit Ballester
+  - Jean Christophe Andrau
+  - Salvatore Spicuglia
+  publisher: Nature communications
+  date: '2015-04-15'
+  link: https://doi.org/10.1038/ncomms7905
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/22746846
+- id: doi:10.1093/nar/gku1280
+  title: Integrative analysis of public ChIP-seq experiments reveals a complex multi-cell
+    regulatory landscape
+  authors:
+  - "Aur\xE9lien Griffon"
+  - Quentin Barbier
+  - Jordi Dalino
+  - Jacques van Helden
+  - Salvatore Spicuglia
+  - Benoit Ballester
+  publisher: Nucleic acids research
+  date: '2014-12-03'
+  link: https://doi.org/10.1093/nar/gku1280
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/15639009
+- id: doi:10.5061/dryad.62gj0
+  title: 'Data from: TAF4, a subunit of transcription factor II D, directs promoter
+    occupancy of nuclear receptor HNF4A during post-natal hepatocyte differentiation'
+  authors:
+  - Daniil Alpern
+  - Diana Langer
+  - Benoit Ballester
+  - Stephanie Le Gras
+  - Christophe Romier
+  - Gabrielle Mengus
+  - Irwin Davidson
+  publisher: Dryad
+  date: '2014-09-16'
+  link: https://doi.org/10.5061/dryad.62gj0
+  section: open-data
+  type: data
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/158552734
+- id: doi:10.7554/elife.03613.021
+  title: 'Author response: TAF4, a subunit of transcription factor II D, directs promoter
+    occupancy of nuclear receptor HNF4A during post-natal hepatocyte differentiation'
+  authors:
+  - Daniil Alpern
+  - Diana Langer
+  - Benoit Ballester
+  - Stephanie Le Gras
+  - Christophe Romier
+  - Gabrielle Mengus
+  - Irwin Davidson
+  publisher: ORCID record
+  date: '2014-09-02'
+  link: https://doi.org/10.7554/elife.03613.021
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/158552794
+- id: doi:10.5061/dryad.62gj0/1
+  title: Gene expression changes upon inactivation of TFIID subunit TAF4 in neontal
+    mouse liver
+  authors:
+  - Daniil Alpern
+  - Diana Langer
+  - Benoit Ballester
+  - Stephanie Le Gras
+  - Christophe Romier
+  - Gabrielle Mengus
+  - Irwin Davidson
+  publisher: Dryad Digital Repository
+  date: '2014-01-01'
+  link: https://doi.org/10.5061/dryad.62gj0/1
+  section: open-data
+  type: data
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: year
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/158552735
+- id: doi:10.7554/elife.02626
+  title: Multi-species, multi-transcription factor binding highlights conserved control
+    of tissue-specific biological pathways
+  authors:
+  - Benoit Ballester
+  - Alejandra Medina-Rivera
+  - Dominic Schmidt
+  - "Mar Gonz\xE0lez-Porta"
+  - Matthew Carlucci
+  - Xiaoting Chen
+  - Kyle Chessman
+  - Andre J Faure
+  - Alister P W Funnell
+  - Angela Goncalves
+  - Claudia Kutter
+  - Margus Lukk
+  - Suraj Menon
+  - William M McLaren
+  - Klara Stefflova
+  - Stephen Watt
+  - Matthew T Weirauch
+  - Merlin Crossley
+  - John C Marioni
+  - Duncan T Odom
+  - Paul Flicek
+  - Michael D Wilson
+  publisher: eLife
+  date: '2014-10-03'
+  link: https://doi.org/10.7554/elife.02626
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/15639010
+- id: doi:10.7554/elife.03613
+  title: TAF4, a subunit of transcription factor II D, directs promoter occupancy
+    of nuclear receptor HNF4A during post-natal hepatocyte differentiation
+  authors:
+  - Daniil Alpern
+  - Diana Langer
+  - Benoit Ballester
+  - Stephanie Le Gras
+  - Christophe Romier
+  - Gabrielle Mengus
+  - Irwin Davidson
+  publisher: eLife
+  date: '2014-09-10'
+  link: https://doi.org/10.7554/elife.03613
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/15639011
+- id: doi:10.1016/j.ajhg.2013.02.003
+  title: A CpG mutational hotspot in a ONECUT binding site accounts for the prevalent
+    variant of hemophilia B Leyden
+  authors:
+  - Alister P W Funnell
+  - Michael D Wilson
+  - Benoit Ballester
+  - Ka Sin Mak
+  - Jon Burdach
+  - Natisha Magan
+  - Richard C M Pearson
+  - Frederic P Lemaigre
+  - Kathryn M Stowell
+  - Duncan T Odom
+  - Paul Flicek
+  - Merlin Crossley
+  publisher: American journal of human genetics
+  date: '2013-03-01'
+  link: https://doi.org/10.1016/j.ajhg.2013.02.003
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: month
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/15639012
+- id: doi:10.1016/j.cell.2011.11.058
+  title: Waves of retrotransposon expansion remodel genome organization and CTCF binding
+    in multiple mammalian lineages
+  authors:
+  - Dominic Schmidt
+  - Petra C Schwalie
+  - Michael D Wilson
+  - Benoit Ballester
+  - "Angela Gon\xE7alves"
+  - Claudia Kutter
+  - Gordon D Brown
+  - Aileen Marshall
+  - Paul Flicek
+  - Duncan T Odom
+  publisher: Cell
+  date: '2012-01-01'
+  link: https://doi.org/10.1016/j.cell.2011.11.058
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: month
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/15639014
+- id: doi:10.1016/j.cell.2012.02.001
+  title: Waves of Retrotransposon Expansion Remodel Genome Organization and CTCF Binding
+    in Multiple Mammalian Lineages
+  authors:
+  - Dominic Schmidt
+  - Petra C. Schwalie
+  - Michael D. Wilson
+  - Benoit Ballester
+  - Angela Goncalves
+  - Claudia Kutter
+  - Gordon D. Brown
+  - Aileen Marshall
+  - Paul Flicek
+  - Duncan T. Odom
+  publisher: Cell
+  date: '2012-02-17'
+  link: https://doi.org/10.1016/j.cell.2012.02.001
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/114567974
+- id: doi:10.3109/10428194.2010.549256
+  title: Identification of proteomic signatures of mantle cell lymphoma, small lymphocytic
+    lymphoma, and marginal zone lymphoma biopsies by surface enhanced laser desorption/ionization-time
+    of flight mass spectrometry
+  authors:
+  - Delphine Rolland
+  - Ali Bouamrani
+  - "R\xE9mi Houlgatte"
+  - "Aur\xE9lie Barbarat"
+  - Claire Ramus
+  - Marie Arlotto
+  - "Beno\xEEt Ballester"
+  - "Fran\xE7oise Berger"
+  - Pascale Felman
+  - Evelyne Callet-Bauchu
+  - Lucile Baseggio
+  - Alexandra Traverse-Glehen
+  - "Sabine Brugi\xE8re"
+  - "J\xE9r\xF4me Garin"
+  - Bertrand Coiffier
+  - "Fran\xE7ois Berger"
+  - Catherine Thieblemont
+  publisher: Leukemia & lymphoma
+  date: '2011-04-01'
+  link: https://doi.org/10.3109/10428194.2010.549256
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: month
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/15639015
+- id: doi:10.1126/science.1186176
+  title: Five-vertebrate ChIP-seq reveals the evolutionary dynamics of transcription
+    factor binding
+  authors:
+  - Dominic Schmidt
+  - Michael D Wilson
+  - Benoit Ballester
+  - Petra C Schwalie
+  - Gordon D Brown
+  - Aileen Marshall
+  - Claudia Kutter
+  - Stephen Watt
+  - Celia P Martinez-Jimenez
+  - Sarah Mackay
+  - Iannis Talianidis
+  - Paul Flicek
+  - Duncan T Odom
+  publisher: Science (New York, N.Y.)
+  date: '2010-05-21'
+  link: https://doi.org/10.1126/science.1186176
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/15639017
+- id: doi:10.1093/nar/gkp972
+  title: Ensembl's 10th year
+  authors:
+  - Paul Flicek
+  - Bronwen L Aken
+  - Benoit Ballester
+  - Kathryn Beal
+  - Eugene Bragin
+  - Simon Brent
+  - Yuan Chen
+  - Peter Clapham
+  - Guy Coates
+  - Susan Fairley
+  - Stephen Fitzgerald
+  - Julio Fernandez-Banet
+  - Leo Gordon
+  - "Stefan Gr\xE4f"
+  - Syed Haider
+  - Martin Hammond
+  - Kerstin Howe
+  - Andrew Jenkinson
+  - Nathan Johnson
+  - "Andreas K\xE4h\xE4ri"
+  - Damian Keefe
+  - Stephen Keenan
+  - Rhoda Kinsella
+  - Felix Kokocinski
+  - Gautier Koscielny
+  - Eugene Kulesha
+  - Daniel Lawson
+  - Ian Longden
+  - Tim Massingham
+  - William McLaren
+  - Karine Megy
+  - Bert Overduin
+  - Bethan Pritchard
+  - Daniel Rios
+  - Magali Ruffier
+  - Michael Schuster
+  - Guy Slater
+  - Damian Smedley
+  - Giulietta Spudich
+  - Y Amy Tang
+  - Stephen Trevanion
+  - Albert Vilella
+  - Jan Vogel
+  - Simon White
+  - Steven P Wilder
+  - Amonida Zadissa
+  - Ewan Birney
+  - Fiona Cunningham
+  - Ian Dunham
+  - Richard Durbin
+  - "Xos\xE9 M Fern\xE1ndez-Suarez"
+  - Javier Herrero
+  - Tim J P Hubbard
+  - Anne Parker
+  - Glenn Proctor
+  - James Smith
+  - Stephen M J Searle
+  publisher: Nucleic acids research
+  date: '2010-01-01'
+  link: https://doi.org/10.1093/nar/gkp972
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: month
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/15639018
+- id: doi:10.1186/1471-2164-11-294
+  title: Consistent annotation of gene expression arrays
+  authors:
+  - "Beno\xEEt Ballester"
+  - Nathan Johnson
+  - Glenn Proctor
+  - Paul Flicek
+  publisher: BMC genomics
+  date: '2010-12-01'
+  link: https://doi.org/10.1186/1471-2164-11-294
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: month
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/15639016
+- id: doi:10.1016/j.nbt.2010.01.295
+  title: The evolution of mammalian transcription factor binding
+  authors: []
+  publisher: New Biotechnology
+  date: '2010-01-01'
+  link: https://doi.org/10.1016/j.nbt.2010.01.295
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: year
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/58748091
+- id: doi:10.1093/nar/gkp265
+  title: BioMart Central Portal--unified access to biological data
+  authors:
+  - Syed Haider
+  - Benoit Ballester
+  - Damian Smedley
+  - Junjun Zhang
+  - Peter Rice
+  - Arek Kasprzyk
+  publisher: Nucleic acids research
+  date: '2009-05-06'
+  link: https://doi.org/10.1093/nar/gkp265
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/15639019
+- id: doi:10.1093/nar/gkp088
+  title: Strand selective generation of endo-siRNAs from the Na/phosphate transporter
+    gene Slc34a1 in murine tissues
+  authors:
+  - Mark Carlile
+  - Daniel Swan
+  - Kelly Jackson
+  - Keziah Preston-Fayers
+  - Benoit Ballester
+  - Paul Flicek
+  - Andreas Werner
+  publisher: Nucleic acids research
+  date: '2009-04-01'
+  link: https://doi.org/10.1093/nar/gkp088
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/15639020
+- id: doi:10.1093/nar/gkn828
+  title: Ensembl 2009
+  authors:
+  - T J P Hubbard
+  - B L Aken
+  - S Ayling
+  - B Ballester
+  - K Beal
+  - E Bragin
+  - S Brent
+  - Y Chen
+  - P Clapham
+  - L Clarke
+  - G Coates
+  - S Fairley
+  - S Fitzgerald
+  - J Fernandez-Banet
+  - L Gordon
+  - S Graf
+  - S Haider
+  - M Hammond
+  - R Holland
+  - K Howe
+  - A Jenkinson
+  - N Johnson
+  - A Kahari
+  - D Keefe
+  - S Keenan
+  - R Kinsella
+  - F Kokocinski
+  - E Kulesha
+  - D Lawson
+  - I Longden
+  - K Megy
+  - P Meidl
+  - B Overduin
+  - A Parker
+  - B Pritchard
+  - D Rios
+  - M Schuster
+  - G Slater
+  - D Smedley
+  - W Spooner
+  - G Spudich
+  - S Trevanion
+  - A Vilella
+  - J Vogel
+  - S White
+  - S Wilder
+  - A Zadissa
+  - E Birney
+  - F Cunningham
+  - V Curwen
+  - R Durbin
+  - X M Fernandez-Suarez
+  - J Herrero
+  - A Kasprzyk
+  - G Proctor
+  - J Smith
+  - S Searle
+  - P Flicek
+  publisher: Nucleic acids research
+  date: '2008-11-25'
+  link: https://doi.org/10.1093/nar/gkn828
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/15639022
+- id: doi:10.1186/1471-2164-10-22
+  title: BioMart--biological queries made easy
+  authors:
+  - Damian Smedley
+  - Syed Haider
+  - Benoit Ballester
+  - Richard Holland
+  - Darin London
+  - Gudmundur Thorisson
+  - Arek Kasprzyk
+  publisher: BMC genomics
+  date: '2009-12-01'
+  link: https://doi.org/10.1186/1471-2164-10-22
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: month
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/15639021
+- id: doi:10.1093/nar/gkm988
+  title: Ensembl 2008
+  authors:
+  - P Flicek
+  - B L Aken
+  - K Beal
+  - B Ballester
+  - M Caccamo
+  - Y Chen
+  - L Clarke
+  - G Coates
+  - F Cunningham
+  - T Cutts
+  - T Down
+  - S C Dyer
+  - T Eyre
+  - S Fitzgerald
+  - J Fernandez-Banet
+  - "S Gr\xE4f"
+  - S Haider
+  - M Hammond
+  - R Holland
+  - K L Howe
+  - K Howe
+  - N Johnson
+  - A Jenkinson
+  - "A K\xE4h\xE4ri"
+  - D Keefe
+  - F Kokocinski
+  - E Kulesha
+  - D Lawson
+  - I Longden
+  - K Megy
+  - P Meidl
+  - B Overduin
+  - A Parker
+  - B Pritchard
+  - A Prlic
+  - S Rice
+  - D Rios
+  - M Schuster
+  - I Sealy
+  - G Slater
+  - D Smedley
+  - G Spudich
+  - S Trevanion
+  - A J Vilella
+  - J Vogel
+  - S White
+  - M Wood
+  - E Birney
+  - T Cox
+  - V Curwen
+  - R Durbin
+  - X M Fernandez-Suarez
+  - J Herrero
+  - T J P Hubbard
+  - A Kasprzyk
+  - G Proctor
+  - J Smith
+  - A Ureta-Vidal
+  - S Searle
+  publisher: Nucleic acids research
+  date: '2007-12-23'
+  link: https://doi.org/10.1093/nar/gkm988
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/15639023
+- id: doi:10.1093/nar/gkl996
+  title: Ensembl 2007
+  authors:
+  - T J P Hubbard
+  - B L Aken
+  - K Beal
+  - B Ballester
+  - M Caccamo
+  - Y Chen
+  - L Clarke
+  - G Coates
+  - F Cunningham
+  - T Cutts
+  - T Down
+  - S C Dyer
+  - S Fitzgerald
+  - J Fernandez-Banet
+  - S Graf
+  - S Haider
+  - M Hammond
+  - J Herrero
+  - R Holland
+  - K Howe
+  - K Howe
+  - N Johnson
+  - A Kahari
+  - D Keefe
+  - F Kokocinski
+  - E Kulesha
+  - D Lawson
+  - I Longden
+  - C Melsopp
+  - K Megy
+  - P Meidl
+  - B Ouverdin
+  - A Parker
+  - A Prlic
+  - S Rice
+  - D Rios
+  - M Schuster
+  - I Sealy
+  - J Severin
+  - G Slater
+  - D Smedley
+  - G Spudich
+  - S Trevanion
+  - A Vilella
+  - J Vogel
+  - S White
+  - M Wood
+  - T Cox
+  - V Curwen
+  - R Durbin
+  - X M Fernandez-Suarez
+  - P Flicek
+  - A Kasprzyk
+  - G Proctor
+  - S Searle
+  - J Smith
+  - A Ureta-Vidal
+  - E Birney
+  publisher: Nucleic acids research
+  date: '2006-12-05'
+  link: https://doi.org/10.1093/nar/gkl996
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/15639024
+- id: doi:10.1038/sj.onc.1208578
+  title: Gene profiling reveals specific oncogenic mechanisms and signaling pathways
+    in oncocytic and papillary thyroid carcinoma
+  authors:
+  - Olivier Baris
+  - Delphine Mirebeau-Prunier
+  - "Fr\xE9d\xE9rique Savagner"
+  - Patrice Rodien
+  - Benoit Ballester
+  - Benoit Ballester
+  - "B\xE9atrice Loriod"
+  - Samuel Granjeaud
+  - Serge Guyetant
+  - Brigitte Franc
+  - "R\xE9mi Houlgatte"
+  - Pascal Reynier
+  - Yves Malthiery
+  publisher: Oncogene
+  date: '2005-06-01'
+  link: https://doi.org/10.1038/sj.onc.1208578
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/15639026
+- id: doi:10.1038/sj.onc.1209178
+  title: Gene expression profiling identifies molecular subgroups among nodal peripheral
+    T-cell lymphomas
+  authors:
+  - B Ballester
+  - O Ramuz
+  - C Gisselbrecht
+  - G Doucet
+  - "L Lo\xEF"
+  - B Loriod
+  - F Bertucci
+  - R Bouabdallah
+  - E Devilard
+  - N Carbuccia
+  - M-J Mozziconacci
+  - D Birnbaum
+  - P Brousset
+  - F Berger
+  - G Salles
+  - "J Bri\xE9re"
+  - R Houlgatte
+  - P Gaulard
+  - L Xerri
+  publisher: Oncogene
+  date: '2006-03-09'
+  link: https://doi.org/10.1038/sj.onc.1209178
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/58748098
+- id: doi:10.1016/s0242-6498(04)94083-7
+  title: "\xC9tablissement d\u2019une classification mol\xE9culaire des lymphomes\
+    \ T p\xE9riph\xE9riques par cDNA-array"
+  authors: []
+  publisher: Annales de Pathologie
+  date: '2004-01-01'
+  link: https://doi.org/10.1016/s0242-6498(04)94083-7
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: year
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/58748089
+- id: doi:10.4049/jimmunol.171.7.3872
+  title: The Sgp3 locus on mouse chromosome 13 regulates nephritogenic gp70 autoantigen
+    expression and predisposes to autoimmunity
+  authors:
+  - Catherine Laporte
+  - "Beno\xEEt Ballester"
+  - Charles Mary
+  - Shozo Izui
+  - Luc Reininger
+  publisher: 'Journal of immunology (Baltimore, Md. : 1950)'
+  date: '2003-10-01'
+  link: https://doi.org/10.4049/jimmunol.171.7.3872
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/15639027
+- id: doi:10.1006/bbrc.2001.5240
+  title: The bacterial nucleoside N(6)-methyldeoxyadenosine induces the differentiation
+    of mammalian tumor cells
+  authors:
+  - D Ratel
+  - S Boisseau
+  - S M Davidson
+  - B Ballester
+  - J Mathieu
+  - M Morange
+  - D Adamski
+  - F Berger
+  - A L Benabid
+  - D Wion
+  publisher: Biochemical and biophysical research communications
+  date: '2001-07-01'
+  link: https://doi.org/10.1006/bbrc.2001.5240
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  date_precision: day
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/161289283
+- id: doi:10.5281/zenodo.11066512
+  title: 'MUFFIN : A suite of tools for the analysis of functional sequencing data
+    - Code'
+  authors:
+  - Pierre de Langen
+  - Benoit Ballester
+  publisher: Zenodo
+  date: '2024-04-25'
+  link: https://doi.org/10.5281/zenodo.11066512
+  section: code
+  type: source
+  orcid: 0000-0002-0834-7135
+  require_doi: true
+  plugin: sources.py
+  file: sources.yaml
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/158552710
+  date_precision: day
+- id: doi:10.1038/s41467-026-71220-6
+  title: Exonic enhancers are a widespread class of dual-function regulatory elements
+  authors:
+  - Jean-Christophe Mouren
+  - Magali Torres
+  - Antoinette van Ouwerkerk
+  - Iris Manosalva
+  - Frederic Gallardo
+  - Salvatore Spicuglia
+  - Benoit Ballester
+  publisher: Nature communications
+  date: '2026-04-02'
+  link: https://doi.org/10.1038/s41467-026-71220-6
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  source: https://cv.hal.science/benoit-ballester
+  date_precision: day
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1093/nargab/lqae051
+  title: 'MUFFIN: a suite of tools for the analysis of functional sequencing data'
+  authors:
+  - Pierre de Langen
+  - Benoit Ballester
+  publisher: NAR genomics and bioinformatics
+  date: '2024-04-04'
+  link: https://doi.org/10.1093/nargab/lqae051
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  source: https://cv.hal.science/benoit-ballester
+  date_precision: day
+  plugin: sources.py
+  file: sources.yaml
+- title: "ADN : un atlas pour mieux conna\xEEtre les r\xE9gions non codantes"
+  authors:
+  - Benoit Ballester
+  publisher: The Conversation
+  section: publications
+  type: article
+  date: '2023-11-26'
+  date_precision: day
+  link: https://theconversation.com/adn-un-atlas-pour-mieux-connaitre-les-regions-non-codantes-204477
+  orcid: 0000-0002-0834-7135
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/158552398
+  plugin: sources.py
+  file: sources.yaml
+- title: An Assessment/Comparison of Ground Truth Datasets for the Identification
+    of Non-Coding Variants using Machine Learning
+  authors:
+  - Franklin Delehelle
+  - Aitor Gonzalez
+  - Benoit Ballester
+  - Pascal Rinet
+  - Camille Berthelot
+  - Crollius Hugues Roest
+  publisher: Human Heredity
+  section: publications
+  type: paper
+  date: '2021-01-01'
+  date_precision: year
+  link: https://publons.com/wos-op/publon/52901680/
+  orcid: 0000-0002-0834-7135
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/114568454
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1093/nar/gkz582
+  title: A map of direct TF-DNA interactions in the human genome
+  authors:
+  - Marius Gheorghe
+  - Geir Kjetil Sandve
+  - Aziz Khan
+  - "Jeanne Ch\xE8neby"
+  - Benoit Ballester
+  - Anthony Mathelier
+  publisher: Nucleic acids research
+  date: '2019-08-22'
+  link: https://doi.org/10.1093/nar/gkz582
+  section: publications
+  type: paper
+  orcid: 0000-0002-0834-7135
+  source: https://cv.hal.science/benoit-ballester
+  date_precision: day
+  plugin: sources.py
+  file: sources.yaml
+- title: 'JASPAR: a comprehensive database of transcription factor binding profiles'
+  authors: []
+  publisher: F1000Research
+  section: publications
+  type: paper
+  date: '2018-01-01'
+  date_precision: year
+  link: https://orcid.org/0000-0002-0834-7135
+  orcid: 0000-0002-0834-7135
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/58748102
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1093/nar/gkr991
+  title: Ensembl 2012
+  authors:
+  - P. Flicek
+  - M. R. Amode
+  - D. Barrell
+  - K. Beal
+  - S. Brent
+  - D. Carvalho-Silva
+  - P. Clapham
+  - G. Coates
+  - S. Fairley
+  - S. Fitzgerald
+  - L. Gil
+  - L. Gordon
+  - M. Hendrix
+  - T. Hourlier
+  - N. Johnson
+  - A. K. Kahari
+  - D. Keefe
+  - S. Keenan
+  - R. Kinsella
+  - M. Komorowska
+  - G. Koscielny
+  - E. Kulesha
+  - P. Larsson
+  - I. Longden
+  - W. McLaren
+  - M. Muffato
+  - B. Overduin
+  - M. Pignatelli
+  - B. Pritchard
+  - H. S. Riat
+  - G. R. S. Ritchie
+  - M. Ruffier
+  - M. Schuster
+  - D. Sobral
+  - Y. A. Tang
+  - K. Taylor
+  - S. Trevanion
+  - J. Vandrovcova
+  - S. White
+  - M. Wilson
+  - S. P. Wilder
+  - B. L. Aken
+  - E. Birney
+  - F. Cunningham
+  - I. Dunham
+  - R. Durbin
+  - X. M. Fernandez-Suarez
+  - J. Harrow
+  - J. Herrero
+  - T. J. P. Hubbard
+  - A. Parker
+  - G. Proctor
+  - G. Spudich
+  - J. Vogel
+  - A. Yates
+  - A. Zadissa
+  - S. M. J. Searle
+  publisher: Nucleic Acids Research
+  date: '2012-01-01'
+  link: https://doi.org/10.1093/nar/gkr991
+  section: publications
+  type: paper
+  date_precision: day
+  orcid: 0000-0002-0834-7135
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/58748092
+  plugin: sources.py
+  file: sources.yaml
+- title: SELDI-TOF identifies specific protein patterns in small lymphocytic lymphoma,
+    marginal zone lymphoma and mantle cell lymphoma
+  authors:
+  - D Rolland
+  - A Bouamrami
+  - B Ballester
+  - S Grangeaud
+  - M Arlotto
+  - A Paret
+  - F Berger
+  - P Felman
+  - E Callet-Bauchu
+  - B Coiffier
+  - R Houlgatte
+  - F Berger
+  - C Thieblemont
+  publisher: Blood
+  section: publications
+  type: paper
+  date: '2005-01-01'
+  date_precision: year
+  link: https://publons.com/wos-op/publon/12820136/
+  orcid: 0000-0002-0834-7135
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/114567998
+  plugin: sources.py
+  file: sources.yaml
+- title: Gene Expression Profiling Analysis in Splenic Marginal Zone Lymphoma Allows
+    To Predict Survival and Histological Transformation.
+  authors: []
+  publisher: ORCID record
+  section: publications
+  type: paper
+  date: '2004-01-01'
+  date_precision: year
+  link: https://orcid.org/0000-0002-0834-7135
+  orcid: 0000-0002-0834-7135
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/58748083
+  plugin: sources.py
+  file: sources.yaml
+- title: Effects of selenium supplementation on malignant lymphoproliferative pathologies
+    associated with OF1 mouse ageing
+  authors:
+  - H.-K. Wong
+  - J. Riondel
+  - V. Ducros
+  - B. Ballester
+  - J. Mathieu
+  - A. Favier
+  publisher: Anticancer Research
+  section: publications
+  type: paper
+  date: '2001-01-01'
+  date_precision: year
+  link: http://www.scopus.com/inward/record.url?eid=2-s2.0-0035056562&partnerID=MN8TOARS
+  orcid: 0000-0002-0834-7135
+  source: https://pub.orcid.org/v3.0/0000-0002-0834-7135/work/161289282
+  plugin: sources.py
+  file: sources.yaml

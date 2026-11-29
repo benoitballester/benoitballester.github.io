@@ -1,129 +1,87 @@
-[![Netlify Status](https://api.netlify.com/api/v1/badges/dcf3d5d0-a4a4-486f-bd9a-64b612392aad/deploy-status)](https://app.netlify.com/sites/brave-bell-c85a34/deploys)
+# Research Lab
 
-# Research lab website template
+Version originale du [modèle Research Lab](https://research-lab.edaoud.com/), issu du dépôt [ericdaat/research-lab-website](https://github.com/ericdaat/research-lab-website).
+Le design du modèle est conservé ; les textes et les publications proviennent de `../lab-website-template`. Les dépendances Jekyll récentes et Docker sont conservés pour le lancement sur ton Mac.
 
-This website is built with [Jekyll](https://jekyllrb.com/).
-It is derived from the great template provided by the
-[Allan Lab](https://www.allanlab.org/aboutwebsite.html), at Leiden University.
+## Démarrer en local
 
-## Setup
+Ouvre **Docker Desktop**, puis lance dans un terminal :
 
-``` bash
-brew install ruby
-gem install bundler jekyll
+```bash
+cd /Users/benoit/work/siteweb/research-lab-website
+bash .docker/run.sh
 ```
 
-Clone this repository, then install the dependencies:
+Attends que Jekyll annonce le démarrage du serveur, puis ouvre **http://localhost:4001/**.
+Le premier lancement construit l'image et installe les dépendances. Tu n'as pas besoin d'installer Ruby ou Bundler sur macOS.
 
-``` bash
-bundle install
+Les modifications des sources sont partagées avec Docker : enregistre un fichier puis actualise le navigateur. Redémarre le serveur après une modification de `_config.yml`.
+
+Pour arrêter le serveur, utilise **Ctrl+C** dans son terminal, ou :
+
+```bash
+docker stop regulatory-research-lab
 ```
 
-## Run
+Pour le redémarrer, relance `bash .docker/run.sh`.
+Si un ancien conteneur tourne encore après la restauration du modèle, arrête-le avant de relancer cette commande.
 
-Run the local webserver with:
+Pour utiliser un autre port :
 
-``` bash
-bundle exec jekyll serve
+```bash
+PORT=4002 bash .docker/run.sh
 ```
 
-## Contribute
+Ouvre alors http://localhost:4002/.
 
-### Add a new member
+## Modifier le contenu
 
-New members are stored as markdown files under
-[_pages/team/_posts](_pages/team/_posts).
+| Élément | Fichier ou dossier |
+| --- | --- |
+| Nom, description, email, adresse du site | `_config.yml` |
+| Accueil | `_pages/home.md` |
+| Recherche | `_pages/research.md` |
+| Membres de l'équipe | `_pages/team/_posts/` |
+| Publications, prépublications, code et données | `_data/citations.yaml` |
+| Actualités | `_data/news.yml` |
+| Offres | `_pages/openings.md` |
+| Images | `images/` |
+| Menu et pied de page | `_includes/` |
+| Structure des pages | `_layouts/` |
+| Styles | `_sass/` et `css/` |
 
-Each new member `.md` file must look like this:
+Le dossier `_site/` est généré automatiquement : modifie les sources plutôt que ce dossier.
 
-``` yaml
----
-layout: member
-category: staff
-title: Researcher Name
-image: researcher.png
-role: Lab Director
-permalink: 'team/researcher-name'
-social:
-    twitter: https://twitter.com/
-    linkedin: https://www.linkedin.com/
-    google-scholar: https://scholar.google.fr/
-    github: https://github.com/
-    website:
-    orcid: https://orcid.org/
-    research-gate: https://www.researchgate.net/
-education:
- - Education
----
+Les images du carrousel d'accueil sont dans `images/slider/`. Leur ordre et leurs textes alternatifs sont définis dans `_data/slider.yaml` : ajoute une entrée dans ce fichier pour ajouter une diapositive. Les images sont ajustées à l'affichage dans un cadre commun au ratio **1 200 × 500**, sans recadrage ni déformation ; sa hauteur reste stable pendant le défilement. Les originaux copiés sont conservés à leur résolution initiale.
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
-tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
-quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
-consequat. Duis aute irure dolor in reprehenderit in voluptate velit
-esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
-cupidatat non proident, sunt in culpa qui officia deserunt
-mollit anim id est laborum.
-```
 
-### Add a new publication
+## Préparer GitHub Pages
 
-Publications are stored as `.json` file under
-[_data/publications.json](_data/publications.json).
-This json file is exported from [Zotero](https://www.zotero.org/)
-bibliography tool.
-
-Just add a new entry to the list like this:
-
-``` json
-{
-  "id": "http://zotero.org/groups/2386072/items/NU9LTX7C",
-  "type": "article-journal",
-  "title": "Foo",
-  "container-title": "IEEE Transactions on Medical Imaging",
-  "page": "448-459",
-  "volume": "38",
-  "issue": "2",
-  "source": "IEEE Xplore",
-  "abstract": "Bar",
-  "DOI": "10.1109/TMI.2018.2865709",
-  "author": [
-    {
-      "family": "",
-      "given": ""
-    },
-  ],
-  "issued": {
-    "date-parts": [
-      [
-        "2019",
-        2
-      ]
-    ]
-  }
-}
-```
-
-### Add news
-
-News are stored as `.yml` file under [_data/news.yml](_data/news.yml).
-
-An entry looks like the following:
+Pour une adresse `https://TON-PSEUDO.github.io/`, utilise un dépôt nommé `TON-PSEUDO.github.io` et les réglages suivants dans `_config.yml` :
 
 ```yaml
-- date: 03/09/19
-  title: "Something great"
-  tags:
-    - some
-    - tags
-  content: Lorem ipsum dolor sit amet, consectetur adipiscing elit,
-    sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-    Eu turpis egestas pretium aenean. Luctus venenatis lectus magna fringilla
-    urna porttitor. Lorem ipsum dolor sit amet. Pellentesque massa placerat
-    duis ultricies. Commodo viverra maecenas accumsan lacus vel.
+url: "https://TON-PSEUDO.github.io"
+baseurl: ""
 ```
 
-### Edit template
+Pour un dépôt nommé `research-lab-website`, l'adresse sera `https://TON-PSEUDO.github.io/research-lab-website/` et `baseurl` devra valoir `"/research-lab-website"`.
 
-We use [Bootstrap](https://getbootstrap.com/) for designing the website.
-Feel free to modify either the [_pages](_pages/) or the
-[_layouts](_layouts/) components.
+Le dépôt utilise Jekyll 4 et contient un plugin personnalisé dans `_plugins/` : prévois un workflow GitHub Actions pour construire et publier `_site/`, puis sélectionne **Settings → Pages → GitHub Actions**. Ce workflow reste à créer ; aucun déploiement n'est configuré ici.
+
+Vérifie `git remote -v` avant de pousser : le dépôt distant d'origine pointe vers le modèle, pas nécessairement vers ton compte.
+
+Une fois ton domaine acheté, tu pourras le configurer dans **Settings → Pages → Custom domain**, régler ses DNS et mettre à jour `url` et `baseurl`.
+
+Voir la [documentation officielle de GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+
+Les textes des projets détaillés se trouvent dans `_pages/projects/`. Les liens et métriques bibliographiques sont copiés dans `_data/publication_resources.yaml` et `_data/publication_metrics.yaml`. Leur actualisation reste effectuée dans le site source ; recopier ces trois fichiers pour mettre à jour la bibliographie. Les profils de membres sont les exemples du site source, à remplacer avant publication. Les images du modèle restent inchangées.
+
+Les quatre articles de « Group highlights » sont configurés dans `_data/publication_highlights.yaml` (DOI, vignette et résumé). Les titres, auteurs et liens sont repris automatiquement des données bibliographiques existantes.
+
+Les abstracts disponibles sont conservés séparément dans `_data/publication_abstracts.json`, avec leur source, pour préserver les données lors d'une mise à jour des citations. Pour rechercher les abstracts manquants (Python 3.9+ et Ruby nécessaires) :
+
+```bash
+python3 scripts/update-publication-abstracts.py
+```
+
+Le script interroge Europe PMC puis Crossref en vérifiant les DOI exacts. Pour les notices sans DOI, il recherche un titre exact dans Europe PMC et vérifie l'année et l'auteur lorsqu'il est renseigné. Ajoute `--refresh` pour revérifier aussi les abstracts déjà enregistrés. Une erreur de récupération ne supprime pas les abstracts existants.

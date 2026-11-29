@@ -1,0 +1,40 @@
+- title: ExonEnhancer
+  subtitle: Exonic enhancers and their dual function
+  image: images/code/exon-detail-source.png
+  image_alt: USP20 exon with transcription factor binding tracks
+  link: https://github.com/benoitballester/ExonEnhancer
+  description: >-
+    Scripts for identifying and characterizing exonic enhancers, integrating
+    transcription factor binding, chromatin accessibility, reporter assays,
+    and functional validation.
+    [GitHub](https://github.com/benoitballester/ExonEnhancer) ·
+    [Zenodo code](https://doi.org/10.5281/zenodo.18255062) ·
+    [Paper](https://doi.org/10.1038/s41467-026-71220-6)
+
+- title: MUFFIN
+  subtitle: Functional sequencing data analysis in Python
+  image: images/code/muffin-illustration.jpg
+  image_alt: MUFFIN chocolate-chip muffin illustration in a blue wrapper
+  link: https://github.com/pdelangen/Muffin
+  description: >-
+    A Python package for processing, analysing, and visualizing count-based
+    functional genomics data, with workflows and examples for bulk and
+    single-cell assays.
+    [GitHub](https://github.com/pdelangen/Muffin) ·
+    [Zenodo code](https://doi.org/10.5281/zenodo.11066512) ·
+    [Documentation](https://muffin.readthedocs.io/) ·
+    [Paper](https://doi.org/10.1093/nargab/lqae051)
+
+- title: Pol2Atlas
+  subtitle: Intergenic transcription in normal and cancer tissues
+  image: images/code/pol2-umap-source.png
+  image_alt: UMAP of intergenic transcription profiles across human tissues
+  link: https://github.com/benoitballester/Pol2Atlas
+  description: >-
+    Analysis code and reproducible workflows for building an atlas of
+    intergenic RNA polymerase II binding and exploring transcription
+    across normal and cancer tissues.
+    [GitHub](https://github.com/benoitballester/Pol2Atlas) ·
+    [Zenodo input data](https://doi.org/10.5281/zenodo.7785393) ·
+    [Zenodo output data](https://doi.org/10.5281/zenodo.8091826) ·
+    [Paper](https://doi.org/10.1016/j.xgen.2023.100411)

@@ -1,0 +1,46 @@
+{%- assign publication = include.publication -%}
+{%- if include.lookup -%}{%- assign publication = site.data.citations | where: 'id', include.lookup | first -%}{%- endif -%}
+{%- if publication -%}
+{%- assign publication_id = publication.id | default: publication.link | default: publication.title | slugify | append: '-' | append: publication.title | slugify | prepend: 'publication-' -%}
+<div class="panel panel-default publication-entry" markdown="0">
+<div class="panel-heading">
+<button class="publication-toggle" type="button" data-toggle="collapse" data-target="#{{ publication_id }}" aria-expanded="false" aria-controls="{{ publication_id }}"{% if include.accordion %} data-parent="#{{ include.accordion }}"{% endif %}>
+<span>{{ publication.authors | join: ', ' | escape }}.</span>
+<span>“{{ publication.title | escape }}”.</span>
+<strong>{{ publication.publisher | escape }}</strong>
+<span>({{ publication.date | date: '%Y' }}).</span>
+<span class="caret" aria-hidden="true"></span>
+</button>
+{% include publication-resources.html publication=publication %}
+</div>
+<div id="{{ publication_id }}" class="panel-collapse collapse">
+<div class="panel-body">
+{%- assign abstract_key = publication.id -%}
+{%- unless abstract_key -%}{%- assign abstract_key = publication.title | prepend: 'title:' -%}{%- endunless -%}
+{%- assign cached_abstract = site.data.publication_abstracts[abstract_key] -%}
+{%- assign local_abstract_text = publication.abstract | default: '' | strip -%}
+{%- assign cached_abstract_text = cached_abstract.abstract | default: '' | strip -%}
+{%- if local_abstract_text != '' or cached_abstract_text != '' %}
+<section class="publication-abstract" aria-label="Abstract">
+<h3 class="publication-abstract-title">Abstract</h3>
+<div class="publication-abstract-text">
+{%- if local_abstract_text != '' -%}
+{{ publication.abstract | markdownify }}
+{%- else -%}
+{{ cached_abstract.abstract }}
+{%- endif %}
+</div>
+{%- if local_abstract_text == '' and cached_abstract.source_url %}
+<p class="publication-abstract-source">Abstract from <a href="{{ cached_abstract.source_url | escape }}">{{ cached_abstract.source | escape }}</a>.</p>
+{%- endif %}
+</section>
+{%- elsif publication.description -%}
+{{ publication.description | markdownify }}
+{%- endif %}
+<p>{{ publication.authors | join: ', ' | escape }}</p>
+<p><em>{{ publication.publisher | escape }}</em> · {{ publication.date | escape }}</p>
+<p><a href="{{ publication.link | escape }}">View publication</a></p>
+</div>
+</div>
+</div>
+{%- endif -%}

@@ -1,0 +1,115 @@
+# Verified project links, kept separate from automatically generated citations.
+# Keys are canonical DOI identifiers. Add a resource only when its link is known.
+doi:10.1038/s41467-026-71220-6:
+  code: https://github.com/benoitballester/ExonEnhancer
+  data: https://doi.org/10.5281/zenodo.17208730
+doi:10.1101/2025.03.27.645641:
+  code: https://github.com/benoitballester/ExonEnhancer
+  data: https://doi.org/10.5281/zenodo.15079250
+doi:10.1093/nargab/lqae051:
+  website: https://muffin.readthedocs.io/
+  code: https://github.com/pdelangen/Muffin
+  data: https://doi.org/10.5281/zenodo.10926960
+doi:10.1101/2023.12.11.570597:
+  website: https://muffin.readthedocs.io/
+  code: https://github.com/pdelangen/Muffin
+  data: https://doi.org/10.5281/zenodo.10708208
+doi:10.1016/j.xgen.2023.100411:
+  code: https://github.com/benoitballester/Pol2Atlas
+  data: https://doi.org/10.5281/zenodo.8091826
+doi:10.1101/2023.03.24.534112:
+  code: https://github.com/benoitballester/Pol2Atlas
+  data: https://doi.org/10.5281/zenodo.7785393
+doi:10.1093/nar/gkab996:
+  website: https://remap.univ-amu.fr/
+  code: https://github.com/remap-cisreg/remap-pipeline
+  data: https://doi.org/10.5281/zenodo.10527087
+doi:10.1093/nar/gkz945:
+  website: https://remap.univ-amu.fr/
+doi:10.1093/nar/gkx1092:
+  website: https://remap.univ-amu.fr/
+doi:10.1093/nar/gku1280:
+  website: https://remap.univ-amu.fr/
+doi:10.1093/nar/gkab1113:
+  website: https://jaspar.elixir.no/
+  code: https://github.com/asntech/jaspar
+  data: https://jaspar.elixir.no/downloads/
+doi:10.1093/nar/gkz1001:
+  website: https://jaspar.elixir.no/
+  code: https://github.com/asntech/jaspar
+  data: https://jaspar.elixir.no/downloads/
+doi:10.1093/nar/gkx1126:
+  website: https://jaspar.elixir.no/
+  code: https://github.com/asntech/jaspar
+  data: https://jaspar.elixir.no/downloads/
+doi:10.1093/database/baad037:
+  website: https://chagasdb.tagc.univ-amu.fr/
+  code: https://github.com/TAGC-ComplexDisease/ChagasDB
+  data: https://chagasdb.tagc.univ-amu.fr/database
+doi:10.1186/s13059-020-01996-3:
+  code: https://doi.org/10.5281/zenodo.3695374
+  data: https://doi.org/10.5281/zenodo.3702149
+doi:10.1093/nar/gky1210:
+  website: https://unibind.uio.no/
+doi:10.7554/elife.03613:
+  data: https://doi.org/10.5061/dryad.62gj0
+
+# Code and data archive records and their associated resources.
+doi:10.5281/zenodo.18339877:
+  code: https://github.com/benoitballester/UponRequest
+  data: https://doi.org/10.5281/zenodo.18375258
+doi:10.5281/zenodo.18375258:
+  code: https://github.com/benoitballester/UponRequest
+doi:10.5281/zenodo.18377385:
+  code: https://github.com/benoitballester/UponRequest
+doi:10.5281/zenodo.15114575:
+  code: https://github.com/benoitballester/ExonEnhancer
+  data: https://doi.org/10.5281/zenodo.15079250
+  paper: https://doi.org/10.1038/s41467-026-71220-6
+doi:10.5281/zenodo.15079250:
+  code: https://github.com/benoitballester/ExonEnhancer
+  paper: https://doi.org/10.1038/s41467-026-71220-6
+doi:10.5281/zenodo.11066512:
+  website: https://muffin.readthedocs.io/
+  code: https://github.com/pdelangen/Muffin
+  data: https://doi.org/10.5281/zenodo.10926960
+  paper: https://doi.org/10.1093/nargab/lqae051
+doi:10.5281/zenodo.10926960:
+  website: https://muffin.readthedocs.io/
+  code: https://github.com/pdelangen/Muffin
+  paper: https://doi.org/10.1093/nargab/lqae051
+doi:10.5281/zenodo.10853625:
+  website: https://remap.univ-amu.fr/
+doi:10.57745/geihvn:
+  website: https://remap.univ-amu.fr/
+doi:10.25504/fairsharing.c8dxsv:
+  website: https://remap.univ-amu.fr/
+doi:10.57745/ongxgd:
+  code: https://github.com/benoitballester/Pol2Atlas
+  paper: https://doi.org/10.1016/j.xgen.2023.100411
+doi:10.5281/zenodo.7785392:
+  code: https://github.com/benoitballester/Pol2Atlas
+  data: https://doi.org/10.5281/zenodo.8091826
+  paper: https://doi.org/10.1016/j.xgen.2023.100411
+doi:10.5281/zenodo.7740073:
+  code: https://github.com/benoitballester/Pol2Atlas
+  paper: https://doi.org/10.1016/j.xgen.2023.100411
+doi:10.5281/zenodo.5510266:
+  website: https://jaspar.elixir.no/
+  code: https://github.com/asntech/jaspar
+  paper: https://doi.org/10.1093/nar/gkab1113
+doi:10.5281/zenodo.5511679:
+  website: https://jaspar.elixir.no/
+  code: https://github.com/asntech/jaspar
+  paper: https://doi.org/10.1093/nar/gkab1113
+doi:10.5281/zenodo.3695374:
+  code: https://github.com/autosome-ru/motif_benchmarks/tree/v1.0.0
+  data: https://doi.org/10.5281/zenodo.3702149
+  paper: https://doi.org/10.1186/s13059-020-01996-3
+doi:10.5281/zenodo.3702149:
+  code: https://github.com/autosome-ru/motif_benchmarks/tree/v1.0.0
+  paper: https://doi.org/10.1186/s13059-020-01996-3
+doi:10.5061/dryad.62gj0:
+  paper: https://doi.org/10.7554/elife.03613
+doi:10.5061/dryad.62gj0/1:
+  paper: https://doi.org/10.7554/elife.03613

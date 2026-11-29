@@ -1,0 +1,10 @@
+{%- assign publications = site.data.citations | where: 'section', include.section | sort: 'date' | reverse -%}
+{%- assign accordion_id = include.section | append: '-' | append: include.preprints | prepend: 'publications-' -%}
+<div class="panel-group" id="{{ accordion_id }}" markdown="0">
+{%- for entry in publications -%}
+{%- assign show = true -%}
+{%- if include.preprints == 'yes' and entry.type != 'preprint' -%}{%- assign show = false -%}{%- endif -%}
+{%- if include.preprints == 'no' and entry.type == 'preprint' -%}{%- assign show = false -%}{%- endif -%}
+{%- if show -%}{%- include publication-entry.html publication=entry accordion=accordion_id -%}{%- endif -%}
+{%- endfor -%}
+</div>

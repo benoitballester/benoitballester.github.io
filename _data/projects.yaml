@@ -1,0 +1,26 @@
+- title: Exonic enhancers
+  subtitle: Coding sequences with a regulatory role
+  image: images/code/exon-enhancer.png
+  link: /projects/exonic-enhancers/
+  description: >-
+    How can a protein-coding exon also act as an enhancer?
+    We identify and characterize exonic enhancers and investigate
+    their roles in gene regulation, evolution, and disease.
+
+- title: Non-coding transcription
+  subtitle: Regulatory activity beyond annotated genes
+  image: images/code/pol2-atlas.png
+  link: /projects/non-coding-transcription/
+  description: >-
+    What does transcription outside annotated genes reveal about cell identity?
+    We integrate RNA polymerase II binding and transcriptomic data
+    to study intergenic activity in normal and cancer tissues.
+
+- title: ReMap
+  subtitle: An open atlas of regulatory regions
+  image: images/projects/remap.jpg
+  link: /projects/remap/
+  description: >-
+    Where do transcriptional regulators bind across the genome?
+    We curate and uniformly analyse public DNA-binding experiments
+    to build accessible maps of regulatory regions across species.

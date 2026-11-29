@@ -14,7 +14,7 @@ layout: default
     </div>
     <div class="row text-center">
         <!-- Avatar -->
-        <img src="{{ site.url }}{{ site.baseurl }}/images/team/{{ page.image }}"
+        <img src="{{ '/images/team/' | append: page.image | relative_url }}"
              class="img-circle"
              style="filter: grayscale(100%); max-width: 200px;"/>
 

@@ -1,0 +1,23 @@
+- image: /images/slider/exonic-enhancers-binding.png
+  alt: Transcription factor binding at exonic enhancers in GARRE1 and USP20
+
+- image: /images/slider/exonic-enhancers-variants.png
+  alt: Coding variants and their effects on exonic enhancer activity
+
+- image: /images/slider/exonic-enhancers-cancer.png
+  alt: Exonic enhancer variants and target gene expression across cancer types
+
+- image: /images/slider/exonic-enhancers-conservation.png
+  alt: Comparison of exonic enhancer conservation between human and mouse
+
+- image: /images/slider/remap-2022-binding-maps.png
+  alt: ReMap 2022 and ReMap 2020 binding maps in human and Arabidopsis
+
+- image: /images/slider/intergenic-transcription-atlas.png
+  alt: Integrating RNA polymerase II ChIP-seq and RNA-seq into an intergenic transcription atlas
+
+- image: /images/slider/intergenic-transcription-umap.png
+  alt: UMAP views of RNA polymerase II datasets and intergenic consensus regions
+
+- image: /images/slider/intergenic-transcription-clusters.png
+  alt: Intergenic transcription clusters, tissue composition and DNase hypersensitivity enrichment

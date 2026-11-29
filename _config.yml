@@ -6,14 +6,13 @@
 # 'jekyll serve'. If you change this file, please restart the server process.
 
 # Site settings
-title: Research Lab
-email: your-email@domain.com
-description: > # this means to ignore newlines until "baseurl:"
-  Write an awesome description for your new site here. You can edit this
-  line in _config.yml. It will appear in your document head meta (for
-  Google search results) and in your feed.xml site description.
+title: Regulatory bioinformatics @TAGC
+email: benoit.ballester@inserm.fr
+description: >-
+  We investigate how the genome controls when and where genes are expressed,
+  and how changes in gene regulation contribute to biological diversity and disease.
 baseurl: ""
-url: ""
+url: "https://benoitballester.github.io"
 
 include:
   - .htaccess
@@ -41,3 +40,9 @@ kramdown:
   enable_coderay: false
   parse_block_html: true # default for kramdown is false. This will enable using Markdown links
 
+
+exclude:
+  - README.md
+  - vendor
+  - Gemfile
+  - Gemfile.lock

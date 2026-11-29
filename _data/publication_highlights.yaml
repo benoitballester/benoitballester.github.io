@@ -1,0 +1,34 @@
+- id: doi:10.1038/s41467-026-71220-6
+  image: /images/publications/exonic-enhancers.png
+  image_alt: Exonic enhancers regulate their host genes and distant genes.
+  summary: >-
+    Protein-coding exons can also act as regulatory elements. We identify and
+    characterize exonic enhancers, exploring their dual function in gene
+    regulation and the effects of genetic variation on their activity.
+
+- id: doi:10.1016/j.xgen.2023.100411
+  image: /images/publications/pol2-atlas.png
+  image_alt: Pol2Atlas integrates RNA polymerase II binding across normal and cancer tissues.
+  summary: >-
+    Transcription outside annotated genes reveals another layer of regulatory
+    activity. We integrate RNA polymerase II binding and transcriptomic data
+    to map intergenic transcription and investigate tissue-specific and
+    cancer-associated patterns.
+
+- id: doi:10.1093/nar/gkab996
+  image: /images/publications/remap-2022.jpg
+  image_alt: ReMap 2022 regulatory atlas tracks for human and Arabidopsis.
+  image_credit: Figure 2 from Hammal et al., Nucleic Acids Research (2022), CC BY-NC 4.0.
+  image_credit_url: https://doi.org/10.1093/nar/gkab996
+  summary: >-
+    An open atlas of regulatory regions built from curated public DNA-binding
+    experiments. ReMap 2022 provides consistently processed catalogs for human,
+    mouse, Drosophila and Arabidopsis to support the study of gene regulation.
+
+- id: doi:10.1093/nargab/lqae051
+  image: /images/publications/muffin.png
+  image_alt: MUFFIN, a suite of tools for the analysis of functional sequencing data.
+  summary: >-
+    MUFFIN is a Python suite for processing, analysing and visualizing
+    count-based functional genomics data, with workflows for bulk and
+    single-cell assays and resources for reproducible analysis.

@@ -1,0 +1,21 @@
+{%- assign publication = include.publication -%}
+{%- assign resources = site.data.publication_resources[publication.id] -%}
+{%- assign metrics = site.data.publication_metrics[publication.id] -%}
+<div class="publication-resources" aria-label="Publication resources">
+{%- if publication.id contains 'doi:' %}
+<a class="btn btn-default btn-sm" href="https://doi.org/{{ publication.id | remove_first: 'doi:' | escape }}" title="DOI">DOI</a>
+{%- endif -%}
+{%- assign kinds = 'pdf,website,code,data,paper' | split: ',' -%}
+{%- for kind in kinds -%}
+{%- assign target = resources[kind] -%}
+{%- if kind == 'pdf' or kind == 'website' -%}{%- assign target = target | default: metrics[kind] -%}{%- endif -%}
+{%- assign label = kind | capitalize -%}
+{%- if kind == 'pdf' -%}{%- assign label = 'PDF' -%}{%- endif -%}
+{%- if target %}
+<a class="btn btn-default btn-sm" href="{{ target | escape }}" title="{{ label }}">{{ label }}</a>
+{%- endif -%}
+{%- endfor -%}
+{%- if metrics.citation_count != nil %}
+<a class="btn btn-default btn-sm" href="{{ metrics.citation_url | escape }}" title="{{ metrics.citation_source | escape }}; updated {{ metrics.updated | escape }}">{{ metrics.citation_count }} citations</a>
+{%- endif %}
+</div>

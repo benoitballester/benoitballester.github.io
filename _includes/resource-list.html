@@ -1,0 +1,16 @@
+{% for item in site.data[include.data] %}
+<div class="panel panel-default" markdown="0">
+  <div class="panel-heading"><h3 class="panel-title"><a href="{% if item.link contains '://' %}{{ item.link | escape }}{% else %}{{ item.link | relative_url }}{% endif %}">{{ item.title | escape }}</a></h3></div>
+  <div class="panel-body{% if include.thumbnails %} featured-code-body{% endif %}">
+    {% if include.thumbnails and item.image %}
+    <a class="featured-code-thumbnail" href="{% if item.link contains '://' %}{{ item.link | escape }}{% else %}{{ item.link | relative_url }}{% endif %}">
+      <img src="{{ item.image | relative_url }}" alt="{{ item.image_alt | escape }}" width="150" height="150" loading="lazy">
+    </a>
+    {% endif %}
+    <div class="featured-code-description">
+    <p><strong>{{ item.subtitle | escape }}</strong></p>
+    {{ item.description | markdownify }}
+    </div>
+  </div>
+</div>
+{% endfor %}

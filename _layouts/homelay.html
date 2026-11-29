@@ -2,26 +2,23 @@
 layout: default
 ---
 
+<div class="home-columns">
 <div id="homeid" class="col-sm-8 ml-0 nopadding-left">
-	<div id="carousel" class="carousel slide" data-ride="carousel" data-interval="5000" data-pause="hover" >
+	<div id="carousel" class="carousel slide" data-ride="carousel" data-interval="5000" data-pause="hover" role="region" aria-label="Research figures">
 		<!-- Menu -->
 		<ol class="carousel-indicators">
-			<li data-target="#carousel" data-slide-to="0" class="active"></li>
-			<li data-target="#carousel" data-slide-to="1"></li>
-			<li data-target="#carousel" data-slide-to="1"></li>
+			{% for slide in site.data.slider %}
+			<li data-target="#carousel" data-slide-to="{{ forloop.index0 }}"{% if forloop.first %} class="active"{% endif %} aria-label="Slide {{ forloop.index }}" title="{{ slide.alt | escape }}"></li>
+			{% endfor %}
 		</ol>
 
 		<!-- Items -->
 		<div class="carousel-inner" markdown="0">
-			<div class="item active">
-				<img src="{{ site.url }}{{ site.baseurl }}/images/slider/slider-image.png" alt="Slide 1" />
+			{% for slide in site.data.slider %}
+			<div class="item{% if forloop.first %} active{% endif %}">
+				<img src="{{ slide.image | relative_url }}" alt="{{ slide.alt | escape }}" width="1200" height="500" />
 			</div>
-			<div class="item">
-				<img src="{{ site.url }}{{ site.baseurl }}/images/slider/slider-image.png" alt="Slide 2" />
-			</div>
-			<div class="item">
-				<img src="{{ site.url }}{{ site.baseurl }}/images/slider/slider-image.png" alt="Slide 2" />
-			</div>
+			{% endfor %}
 		</div>
 		<a class="left carousel-control" href="#carousel" role="button" data-slide="prev">
 		<span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
@@ -38,4 +35,5 @@ layout: default
 
 <div id="newsid" class="col-sm-4 nopadding-right" >
 	{% include tweets.html %}
+</div>
 </div>

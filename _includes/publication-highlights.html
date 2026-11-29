@@ -1,0 +1,22 @@
+<div class="publication-highlights" markdown="0">
+{%- for highlight in site.data.publication_highlights -%}
+{%- assign paper = site.data.citations | where: 'id', highlight.id | first -%}
+{%- if paper %}
+<article class="publication-highlight" aria-labelledby="highlight-{{ forloop.index }}">
+<a class="publication-highlight-image" href="{{ paper.link | escape }}" aria-label="Read {{ paper.title | escape }}">
+<img src="{{ highlight.image | relative_url }}" alt="{{ highlight.image_alt | escape }}" loading="lazy" width="400" height="160">
+</a>
+<h3 id="highlight-{{ forloop.index }}"><a href="{{ paper.link | escape }}">{{ paper.title | escape }}</a></h3>
+<p>{{ highlight.summary | escape }}</p>
+<div class="publication-highlight-details">
+<p class="publication-highlight-authors">{{ paper.authors | join: ', ' | escape }}</p>
+<p><strong>{{ paper.publisher | escape }}</strong> · {{ paper.date | date: '%Y' }}</p>
+{% include publication-resources.html publication=paper %}
+{%- if highlight.image_credit %}
+<p class="publication-highlight-credit"><a href="{{ highlight.image_credit_url | escape }}">{{ highlight.image_credit | escape }}</a></p>
+{%- endif %}
+</div>
+</article>
+{%- endif -%}
+{%- endfor %}
+</div>

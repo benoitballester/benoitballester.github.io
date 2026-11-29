@@ -6,18 +6,19 @@ sitemap: false
 permalink: /team/
 ---
 
-<h1>{{page.title}}</h1>
+<h1>People</h1>
+<p>Meet the people in our regulatory bioinformatics group at the TAGC lab.</p>
 
 <!-- Staff -->
 
-<h2><a id="staff"></a>Staff</h2>
+<h2><a id="staff"></a>Current members</h2>
 {% assign members = site.posts | where: 'category', 'staff' | sort: 'date' %}
 {% for member in members %}
 <div class="card team-member-card">
     <div class="row mt-3">
         <div class="col-md-2">
-            <a href={{member.url}}>
-                <img src="{{ site.url }}{{ site.baseurl }}/images/team/{{ member.image }}"
+            <a href="{{ member.url | relative_url }}">
+                <img src="{{ '/images/team/' | append: member.image | relative_url }}"
                     class="card-img img-responsive img-thumbnail"
                     style="filter: grayscale(100%); max-width: 100px;"/>
             </a>
@@ -35,14 +36,14 @@ permalink: /team/
 
 <!-- Students -->
 
-<h2><a id="student"></a>Students</h2>
-{% assign members = site.posts | where: 'category', 'student' | sort: 'date' %}
+<h2><a id="alumni"></a>Alumni</h2>
+{% assign members = site.posts | where: 'category', 'alumni' | sort: 'date' %}
 {% for member in members %}
 <div class="card team-member-card">
     <div class="row mt-3">
         <div class="col-md-2">
-            <a href={{member.url}}>
-                <img src="{{ site.url }}{{ site.baseurl }}/images/team/{{ member.image }}"
+            <a href="{{ member.url | relative_url }}">
+                <img src="{{ '/images/team/' | append: member.image | relative_url }}"
                     class="card-img img-responsive img-thumbnail"
                     style="filter: grayscale(100%); max-width: 100px;"/>
             </a>
