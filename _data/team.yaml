@@ -3,48 +3,171 @@ current_members:
     role: Inserm Research Director, Ph.D, HDR · Leader
     image: benoit-ballester.jpg
     image_source: https://tagc.univ-amu.fr/fr/annuaire/ballester-benoit
+    links:
+      - label: ORCID
+        url: "https://orcid.org/0000-0002-0834-7135"
+        icon: orcid
+      - label: LinkedIn
+        url: "https://www.linkedin.com/in/benoitballester/"
+        icon: linkedin
+      - label: Google Scholar
+        url: "https://scholar.google.com/citations?user=qeTy2ZcAAAAJ"
+        icon: google-scholar
+      - label: GitHub
+        url: "https://github.com/benoitballester"
+        icon: github
+      - label: TAGC profile
+        url: "https://tagc.univ-amu.fr/fr/annuaire/ballester-benoit"
+        icon: tagc
+      - label: HAL CV
+        url: "https://cv.hal.science/benoit-ballester"
+        icon: hal
   - name: Narimène Assaidi
     role: PhD student · Exonic enhancers
+    image: narimene-assaidi.jpg
+    links:
+      - label: LinkedIn
+        url: "https://www.linkedin.com/in/narimene-assaidi/"
+        icon: linkedin
   - name: Magali Torres
-    role: Research engineer, Inserm · PhD candidate through VAE
+    role: Research engineer, Inserm · PhD candidate through VAE,  Co-supervised with Salvatore Spicuglia
     image: magali-torres.jpg
     image_source: https://tagc.univ-amu.fr/fr/annuaire/torres-magali
+    links:
+      - label: ORCID
+        url: "https://orcid.org/0000-0002-7760-3809"
+        icon: orcid
   - name: Opaline Lopes
-    role: PhD student · Co-supervised with Anamaria Necsulea
+    role: PhD student · Co-supervised with
+    role_link:
+      label: Anamaria Necsulea @LBBE
+      url: https://lbbe.univ-lyon1.fr/fr/annuaires-des-membres/necsulea-anamaria
+    image: opaline-lopes.jpg
+    links:
+      - label: LinkedIn
+        url: "https://www.linkedin.com/in/opaline-lopes-0a5779347/"
+        icon: linkedin
   - name: Louis Souville
     role: Research engineer, Inserm · Part-time, ReMap
     image: louis-souville.jpg
     image_source: https://tagc.univ-amu.fr/fr/annuaire/souville-louis
+    links:
+      - label: ORCID
+        url: "https://orcid.org/0009-0007-6637-2332"
+        icon: orcid
+      - label: LinkedIn
+        url: "https://www.linkedin.com/in/louis-souville-b4662922b/"
+        icon: linkedin
   - name: Asmaa Yahia
     role: MSc student in Bioinformatics · M1 · Co-supervised with Jacques van Helden
   - name: Lilou Imbert
     role: Undergraduate student · L3
+    image: lilou-imbert.png
+    links:
+      - label: LinkedIn
+        url: "https://www.linkedin.com/in/lilou-imbert-a32038356/"
+        icon: linkedin
 
 alumni:
   - name: Jean-Christophe Mouren
     role: PhD student · Exonic enhancers
     image: jean-christophe-mouren.jpg
     image_source: https://tagc.univ-amu.fr/fr/alumni/2025
+    links:
+      - label: ORCID
+        url: "https://orcid.org/0000-0002-1543-6371"
+        icon: orcid
+      - label: LinkedIn
+        url: "https://www.linkedin.com/in/jean-christophe-mouren-116b881b6/"
+        icon: linkedin
   - name: Pierre de Langen
     role: PhD student · Intergenic transcription
+    image: pierre-de-langen.jpg
     previous_role: MSc student · M2, 2020
+    links:
+      - label: ORCID
+        url: "https://orcid.org/0000-0001-6119-2438"
+        icon: orcid
+      - label: LinkedIn
+        url: "https://www.linkedin.com/in/pierre-de-langen-a73b8b244/"
+        icon: linkedin
   - name: Fayrouz Hammal
     role: PhD student · ReMap and gene regulation
+    image: fayrouz-hammal.jpg
+    links:
+      - label: ORCID
+        url: "https://orcid.org/0000-0002-7612-4953"
+        icon: orcid
+      - label: LinkedIn
+        url: "https://www.linkedin.com/in/fayrouz-hammal-702221173/"
+        icon: linkedin
   - name: Jeanne Chèneby
     role: PhD student · Identification and characterisation of cis-regulatory elements
+    image: jeanne-cheneby.jpg
+    links:
+      - label: ORCID
+        url: "https://orcid.org/0000-0003-4553-3110"
+        icon: orcid
+      - label: LinkedIn
+        url: "https://www.linkedin.com/in/cheneby-jeanne/"
+        icon: linkedin
   - name: Aurélien Griffon
     role: PhD student · Regulatory landscapes and ChIP-seq integration
+    image: aurelien-griffon.jpg
+    image_source: https://www.linkedin.com/in/aureliengriffon/
+    links:
+      - label: LinkedIn
+        url: "https://www.linkedin.com/in/aureliengriffon/"
+        icon: linkedin
   - name: Hugo Martin
     role: MSc student · M1, 2020 · ReMap
+    image: hugo-martin.jpg
+    links:
+      - label: ORCID
+        url: "https://orcid.org/0009-0004-4034-4964"
+        icon: orcid
+      - label: LinkedIn
+        url: "https://www.linkedin.com/in/hugo-n-g-martin-a48b38215/"
+        icon: linkedin
   - name: Adèle Simler
     role: Research intern · 2020
+    image: adele-simler.jpg
+    links:
+      - label: LinkedIn
+        url: "https://www.linkedin.com/in/ad%C3%A8le-simler-772254185/"
+        icon: linkedin
   - name: Louai Kassa Baghdouche
     role: Research intern · 2021
+    image: louai-kassa-baghdouche.jpg
+    links:
+      - label: LinkedIn
+        url: "https://www.linkedin.com/in/louai-kb/"
+        icon: linkedin
   - name: Andreia Campos Ferreira
     role: Research intern · 2022
+    links:
+      - label: LinkedIn
+        url: "https://www.linkedin.com/in/andreia-campos-ferreira-6b067928b/"
+        icon: linkedin
   - name: Allyssa Douida
     role: MSc student · ReMap
+    links:
+      - label: LinkedIn
+        url: "https://www.linkedin.com/in/allyssa-d-574b251a0/"
+        icon: linkedin
   - name: Zacharie Ménétrier
     role: MSc student · ReMap
+    image: zacharie-menetrier.jpg
+    links:
+      - label: LinkedIn
+        url: "https://www.linkedin.com/in/zacharie-menetrier/"
+        icon: linkedin
   - name: Martin Mestdagh
     role: MSc student · ReMap
+    links:
+      - label: ORCID
+        url: "https://orcid.org/0000-0001-7558-8628"
+        icon: orcid
+      - label: LinkedIn
+        url: "https://www.linkedin.com/in/martin-mestdagh-a68583151/"
+        icon: linkedin

@@ -13,7 +13,17 @@
       <div class="col-md-9">
         <div class="card-body">
           <h3 class="card-title h4">{{ member.name | escape }}</h3>
-          <p class="card-text">{{ member.role | escape }}</p>
+          <p class="card-text">{{ member.role | escape }}{% if member.role_link %} <a href="{{ member.role_link.url | escape }}">{{ member.role_link.label | escape }}</a>{% endif %}</p>
+          {% if member.links %}
+          <p class="team-member-links">
+            {% for link in member.links %}
+            <a href="{{ link.url | escape }}" aria-label="{{ link.label | escape }} — {{ member.name | escape }}">
+              {% include profile-icon.html icon=link.icon %}
+              <span>{{ link.label | escape }}</span>
+            </a>
+            {% endfor %}
+          </p>
+          {% endif %}
           {% if member.previous_role %}
           <p class="text-muted">{{ member.previous_role | escape }}</p>
           {% endif %}

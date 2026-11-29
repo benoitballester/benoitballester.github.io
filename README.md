@@ -78,6 +78,8 @@ Les textes des projets détaillés se trouvent dans `_pages/projects/`. Les lien
 
 Les portraits de l'équipe se trouvent dans `images/team/` et s'affichent dans des vignettes de **150 × 150 px**. Pour ajouter un portrait, renseigne son nom de fichier dans le champ `image` du membre dans `_data/team.yaml` ; le champ `image_source` conserve le lien vers la page d'origine. Sans portrait, la vignette d'attente du modèle est utilisée.
 
+Les portraits restent en couleur. Les profils ORCID, LinkedIn et autres sont définis dans la liste `links` de chaque membre (`label`, `url`, `icon`) et affichés sous son rôle. Seuls les profils identifiés sont renseignés.
+
 Les quatre articles de « Group highlights » sont configurés dans `_data/publication_highlights.yaml` (DOI, vignette et résumé). Les titres, auteurs et liens sont repris automatiquement des données bibliographiques existantes.
 
 Les abstracts disponibles sont conservés séparément dans `_data/publication_abstracts.json`, avec leur source, pour préserver les données lors d'une mise à jour des citations. Pour rechercher les abstracts manquants (Python 3.9+ et Ruby nécessaires) :
