@@ -4,8 +4,9 @@
 		<div class="row">
 			<div class="col-sm-4">
 				<p>{{ site.title }}</p>
-				<img class="img-fluid" src="{{ site.baseurl }}/images/logo/lab-logo.png"
-				     style="max-width: 100px;">
+				<img src="{{ '/images/logo/coding-regulation-100.png' | relative_url }}?v={{ site.time | date: '%s' }}"
+				     alt="Regulatory bioinformatics logo" width="100" height="100"
+				     style="display: block; width: 100px; height: 100px;" loading="lazy">
 			</div>
 
 			<div class="col-sm-4">

@@ -52,6 +52,10 @@ Ouvre alors http://localhost:4002/.
 
 Le dossier `_site/` est généré automatiquement : modifie les sources plutôt que ce dossier.
 
+Le logo du pied de page est `images/logo/coding-regulation-100.png` (proposition 1), sur fond transparent en **100 × 100 px**. Le dessin reste centré horizontalement et verticalement. Les trois propositions originales, leur comparaison et les prompts de génération sont conservés dans `_design/logo-proposals/`. Ce dossier d'archives est ignoré par Jekyll et ne fait pas partie du site publié ; ouvre `compare.html` dans ce dossier pour revoir les trois options.
+
+La version centrée `images/logo/coding-regulation-150.png` est obtenue par un recadrage carré de 998 × 998 px à partir du point (100, 160) de `images/logo/coding-regulation.png`, puis une réduction proportionnelle. Le PNG de 100 × 100 px est une réduction de cette version. Le fichier image original reste intact ; aucun redessin n'est appliqué au logo.
+
 Les images du carrousel d'accueil sont dans `images/slider/`. Leur ordre et leurs textes alternatifs sont définis dans `_data/slider.yaml` : ajoute une entrée dans ce fichier pour ajouter une diapositive. Les images sont ajustées à l'affichage dans un cadre commun au ratio **1 200 × 500**, sans recadrage ni déformation ; sa hauteur reste stable pendant le défilement. Les originaux copiés sont conservés à leur résolution initiale.
 
 
