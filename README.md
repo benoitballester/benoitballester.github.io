@@ -90,7 +90,7 @@ Voir la [documentation officielle de GitHub Pages](https://docs.github.com/en/pa
 
 Les textes des projets détaillés se trouvent dans `_pages/projects/`. Les liens et métriques bibliographiques sont copiés dans `_data/publication_resources.yaml` et `_data/publication_metrics.yaml`. Leur actualisation reste effectuée dans le site source ; recopier ces trois fichiers pour mettre à jour la bibliographie. Les membres actuels et les alumni sont définis dans `_data/team.yaml` et affichés dans l'ordre de ce fichier sur la page People. Les images du modèle restent inchangées.
 
-Les portraits de l'équipe se trouvent dans `images/team/` et s'affichent dans des vignettes de **150 × 150 px**. Pour ajouter un portrait, renseigne son nom de fichier dans le champ `image` du membre dans `_data/team.yaml` ; le champ `image_source` conserve le lien vers la page d'origine. Sans portrait, la vignette d'attente du modèle est utilisée.
+Les portraits de l'équipe se trouvent dans `images/team/` et s'affichent dans des vignettes de **150 × 150 px**. Pour ajouter un portrait, renseigne son nom de fichier dans le champ `image` du membre dans `_data/team.yaml` ; le champ `image_source` conserve le lien vers la page d'origine. Sans portrait, `images/team/avatar-placeholder.svg` affiche une silhouette neutre sur fond bleu clair, dans le même cadre que les photos.
 
 Les portraits restent en couleur. Les profils ORCID, LinkedIn et autres sont définis dans la liste `links` de chaque membre (`label`, `url`, `icon`) et affichés sous son rôle. Seuls les profils identifiés sont renseignés.
 
