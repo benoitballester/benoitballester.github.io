@@ -58,6 +58,16 @@ La version centrée `images/logo/coding-regulation-150.png` est obtenue par un r
 
 Les images du carrousel d'accueil sont dans `images/slider/`. Leur ordre et leurs textes alternatifs sont définis dans `_data/slider.yaml` : ajoute une entrée dans ce fichier pour ajouter une diapositive. Les images sont ajustées à l'affichage dans un cadre commun au ratio **1 200 × 500**, sans recadrage ni déformation ; sa hauteur reste stable pendant le défilement. Les originaux copiés sont conservés à leur résolution initiale.
 
+## Référencement et robots
+
+Jekyll génère `/robots.txt` et `/sitemap.xml` à chaque compilation. Les URL absolues utilisent `url` et `baseurl` dans `_config.yml` : vérifie ces réglages avant le déploiement.
+
+Le fichier `robots.txt` autorise tous les robots, dont explicitement `OAI-SearchBot` pour la recherche ChatGPT, et déclare l'adresse du sitemap. Cette règle générale autorise aussi les robots d'entraînement ; elle ne garantit ni indexation ni citation.
+
+Le sitemap recense automatiquement les pages HTML, y compris les nouvelles pages et la page People. Ajoute `sitemap: false` dans le front matter d'une page pour l'en exclure (comme la page 404 et l'ancienne page News). Ce réglage concerne uniquement le sitemap ; il n'interdit pas l'indexation. Les dates de modification ne sont pas déclarées, car aucune date fiable n'est actuellement renseignée pour chaque page.
+
+Après publication, vérifie les deux fichiers sur le site en ligne et soumets `/sitemap.xml` dans Google Search Console et Bing Webmaster Tools. Le fichier `robots.txt` doit être accessible à la racine du domaine ; pour un site publié dans un sous-dossier, ce fichier doit être géré à la racine du domaine d'hébergement.
+
 
 ## Préparer GitHub Pages
 
